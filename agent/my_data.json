@@ -1,0 +1,1203 @@
+{
+  "restaurant": {
+    "name": "Casa Guadalajara",
+    "tagline": "Authentic Mexican Cuisine Since 1998",
+    "description": "Family-owned restaurant serving traditional Mexican dishes with recipes passed down through generations",
+    "cuisine_type": "Mexican",
+    "price_range": "$$",
+    "established_year": 1998,
+    
+    "contact": {
+      "phone": "+1-555-0123",
+      "email": "info@casaguadalajara.com",
+      "website": "https://www.casaguadalajara.com",
+      "social_media": {
+        "facebook": "@CasaGuadalajaraRestaurant",
+        "instagram": "@casaguadalajara",
+        "twitter": "@CasaGuadalajara"
+      }
+    },
+    
+    "locations": [
+      {
+        "location_id": "main",
+        "name": "Main Location",
+        "address": {
+          "street": "1234 Mission Street",
+          "city": "San Diego",
+          "state": "CA",
+          "zip": "92101",
+          "country": "USA"
+        },
+        "coordinates": {
+          "latitude": 32.7157,
+          "longitude": -117.1611
+        },
+        "parking": {
+          "available": true,
+          "type": "street_and_lot",
+          "details": "Free street parking after 6pm, paid lot adjacent to restaurant"
+        },
+        "accessibility": {
+          "wheelchair_accessible": true,
+          "accessible_restrooms": true,
+          "accessible_parking": true,
+          "braille_menu": true
+        }
+      }
+    ],
+    
+    "hours": {
+      "regular": {
+        "monday": {
+          "open": "11:00",
+          "close": "22:00",
+          "is_closed": false
+        },
+        "tuesday": {
+          "open": "11:00",
+          "close": "22:00",
+          "is_closed": false
+        },
+        "wednesday": {
+          "open": "11:00",
+          "close": "22:00",
+          "is_closed": false
+        },
+        "thursday": {
+          "open": "11:00",
+          "close": "22:00",
+          "is_closed": false
+        },
+        "friday": {
+          "open": "11:00",
+          "close": "23:00",
+          "is_closed": false
+        },
+        "saturday": {
+          "open": "10:00",
+          "close": "23:00",
+          "is_closed": false
+        },
+        "sunday": {
+          "open": "10:00",
+          "close": "21:00",
+          "is_closed": false
+        }
+      },
+      "special_hours": {
+        "happy_hour": {
+          "days": ["monday", "tuesday", "wednesday", "thursday", "friday"],
+          "start": "15:00",
+          "end": "18:00",
+          "description": "Discounted appetizers and drinks"
+        },
+        "brunch": {
+          "days": ["saturday", "sunday"],
+          "start": "10:00",
+          "end": "14:00",
+          "description": "Weekend brunch with bottomless mimosas"
+        }
+      },
+      "holiday_hours": [
+        {
+          "holiday": "New Year's Day",
+          "date": "01-01",
+          "open": "12:00",
+          "close": "20:00"
+        },
+        {
+          "holiday": "Cinco de Mayo",
+          "date": "05-05",
+          "open": "10:00",
+          "close": "01:00",
+          "special_note": "Extended hours for celebration"
+        },
+        {
+          "holiday": "Independence Day",
+          "date": "07-04",
+          "open": "11:00",
+          "close": "22:00"
+        },
+        {
+          "holiday": "Thanksgiving",
+          "date": "11-28",
+          "is_closed": true
+        },
+        {
+          "holiday": "Christmas Eve",
+          "date": "12-24",
+          "open": "11:00",
+          "close": "18:00"
+        },
+        {
+          "holiday": "Christmas Day",
+          "date": "12-25",
+          "is_closed": true
+        }
+      ],
+      "kitchen_closing_note": "Kitchen closes 30 minutes before restaurant closing time",
+      "last_seating": "30 minutes before closing"
+    },
+    
+    "menu": {
+      "last_updated": "2024-11-01",
+      "dietary_info_available": true,
+      "allergen_info_available": true,
+      
+      "categories": [
+        {
+          "category_id": "appetizers",
+          "name": "Appetizers",
+          "description": "Start your meal with authentic Mexican starters",
+          "items": [
+            {
+              "item_id": "app001",
+              "name": "Guacamole Tradicional",
+              "description": "Fresh avocados, cilantro, onions, tomatoes, lime, jalapeños, served with house-made tortilla chips",
+              "price": 12.99,
+              "spice_level": 2,
+              "preparation_time_minutes": 10,
+              "ingredients": ["avocados", "cilantro", "onions", "tomatoes", "lime", "jalapeños", "tortilla chips"],
+              "allergens": ["none"],
+              "dietary": {
+                "vegetarian": true,
+                "vegan": true,
+                "gluten_free": true,
+                "dairy_free": true
+              },
+              "calories": 320,
+              "popular": true,
+              "customizable": true,
+              "customization_options": ["add bacon", "extra spicy", "mild (no jalapeños)"]
+            },
+            {
+              "item_id": "app002",
+              "name": "Queso Fundido",
+              "description": "Melted Chihuahua cheese with chorizo, roasted poblano peppers, served with flour tortillas",
+              "price": 14.99,
+              "spice_level": 2,
+              "preparation_time_minutes": 12,
+              "ingredients": ["chihuahua cheese", "chorizo", "poblano peppers", "flour tortillas", "onions"],
+              "allergens": ["dairy", "gluten", "pork"],
+              "dietary": {
+                "vegetarian": false,
+                "vegan": false,
+                "gluten_free": false,
+                "dairy_free": false
+              },
+              "calories": 580,
+              "popular": true,
+              "customizable": true,
+              "customization_options": ["vegetarian (no chorizo)", "add shrimp", "corn tortillas"]
+            },
+            {
+              "item_id": "app003",
+              "name": "Nachos Supreme",
+              "description": "House-made tortilla chips topped with refried beans, melted cheese, jalapeños, sour cream, guacamole, pico de gallo",
+              "price": 13.99,
+              "spice_level": 2,
+              "preparation_time_minutes": 15,
+              "ingredients": ["tortilla chips", "refried beans", "cheese blend", "jalapeños", "sour cream", "guacamole", "pico de gallo"],
+              "allergens": ["dairy", "gluten"],
+              "dietary": {
+                "vegetarian": true,
+                "vegan": false,
+                "gluten_free": false,
+                "dairy_free": false
+              },
+              "add_protein_options": [
+                {"name": "chicken", "price": 4.99},
+                {"name": "carnitas", "price": 5.99},
+                {"name": "carne asada", "price": 6.99}
+              ],
+              "calories": 890,
+              "serves": 2
+            },
+            {
+              "item_id": "app004",
+              "name": "Elote (Mexican Street Corn)",
+              "description": "Grilled corn on the cob with mayo, cotija cheese, chili powder, lime",
+              "price": 7.99,
+              "spice_level": 1,
+              "preparation_time_minutes": 8,
+              "ingredients": ["corn", "mayonnaise", "cotija cheese", "chili powder", "lime"],
+              "allergens": ["dairy", "eggs"],
+              "dietary": {
+                "vegetarian": true,
+                "vegan": false,
+                "gluten_free": true,
+                "dairy_free": false
+              },
+              "calories": 250
+            }
+          ]
+        },
+        {
+          "category_id": "tacos",
+          "name": "Tacos",
+          "description": "Authentic tacos served on corn or flour tortillas",
+          "items": [
+            {
+              "item_id": "taco001",
+              "name": "Tacos al Pastor",
+              "description": "Marinated pork with pineapple, onions, cilantro, served on corn tortillas",
+              "price": 15.99,
+              "quantity": 3,
+              "spice_level": 2,
+              "preparation_time_minutes": 12,
+              "ingredients": ["pork", "pineapple", "onions", "cilantro", "corn tortillas", "adobo spices"],
+              "allergens": ["pork"],
+              "dietary": {
+                "vegetarian": false,
+                "vegan": false,
+                "gluten_free": true,
+                "dairy_free": true
+              },
+              "calories": 420,
+              "popular": true,
+              "signature_dish": true
+            },
+            {
+              "item_id": "taco002",
+              "name": "Tacos de Carne Asada",
+              "description": "Grilled steak with onions, cilantro, guacamole, served on corn tortillas",
+              "price": 16.99,
+              "quantity": 3,
+              "spice_level": 1,
+              "preparation_time_minutes": 10,
+              "ingredients": ["beef", "onions", "cilantro", "guacamole", "corn tortillas"],
+              "allergens": ["beef"],
+              "dietary": {
+                "vegetarian": false,
+                "vegan": false,
+                "gluten_free": true,
+                "dairy_free": true
+              },
+              "calories": 480,
+              "popular": true
+            },
+            {
+              "item_id": "taco003",
+              "name": "Fish Tacos",
+              "description": "Beer-battered or grilled fish, cabbage slaw, chipotle crema, pico de gallo",
+              "price": 16.99,
+              "quantity": 3,
+              "spice_level": 2,
+              "preparation_time_minutes": 12,
+              "ingredients": ["white fish", "cabbage", "chipotle crema", "pico de gallo", "corn tortillas"],
+              "allergens": ["fish", "dairy", "gluten"],
+              "dietary": {
+                "vegetarian": false,
+                "vegan": false,
+                "gluten_free": false,
+                "dairy_free": false
+              },
+              "customization_options": ["grilled instead of battered (GF)", "shrimp instead of fish"],
+              "calories": 450
+            },
+            {
+              "item_id": "taco004",
+              "name": "Vegetarian Tacos",
+              "description": "Grilled vegetables, black beans, avocado, lettuce, pico de gallo",
+              "price": 13.99,
+              "quantity": 3,
+              "spice_level": 1,
+              "preparation_time_minutes": 10,
+              "ingredients": ["bell peppers", "zucchini", "black beans", "avocado", "lettuce", "pico de gallo", "corn tortillas"],
+              "allergens": ["none"],
+              "dietary": {
+                "vegetarian": true,
+                "vegan": true,
+                "gluten_free": true,
+                "dairy_free": true
+              },
+              "calories": 320
+            }
+          ]
+        },
+        {
+          "category_id": "entrees",
+          "name": "Entrées",
+          "description": "Traditional Mexican main courses",
+          "items": [
+            {
+              "item_id": "ent001",
+              "name": "Enchiladas Verdes",
+              "description": "Three corn tortillas filled with chicken, topped with tomatillo sauce, sour cream, cotija cheese, served with rice and beans",
+              "price": 17.99,
+              "quantity": 3,
+              "spice_level": 2,
+              "preparation_time_minutes": 18,
+              "ingredients": ["chicken", "corn tortillas", "tomatillo sauce", "sour cream", "cotija cheese", "rice", "beans"],
+              "allergens": ["dairy", "chicken"],
+              "dietary": {
+                "vegetarian": false,
+                "vegan": false,
+                "gluten_free": true,
+                "dairy_free": false
+              },
+              "calories": 720,
+              "sides_included": ["mexican rice", "refried beans"],
+              "customization_options": ["cheese filling", "beef filling", "red sauce instead"]
+            },
+            {
+              "item_id": "ent002",
+              "name": "Carnitas Platter",
+              "description": "Slow-cooked pork shoulder, served with rice, beans, guacamole, pico de gallo, tortillas",
+              "price": 19.99,
+              "spice_level": 1,
+              "preparation_time_minutes": 15,
+              "ingredients": ["pork shoulder", "rice", "beans", "guacamole", "pico de gallo", "tortillas"],
+              "allergens": ["pork", "gluten"],
+              "dietary": {
+                "vegetarian": false,
+                "vegan": false,
+                "gluten_free": false,
+                "dairy_free": true
+              },
+              "calories": 890,
+              "popular": true,
+              "sides_included": ["mexican rice", "black beans", "guacamole", "pico de gallo"],
+              "tortilla_choice": ["flour", "corn"]
+            },
+            {
+              "item_id": "ent003",
+              "name": "Mole Poblano",
+              "description": "Chicken breast in traditional mole sauce with chocolate, chilies, spices, served with rice and beans",
+              "price": 18.99,
+              "spice_level": 2,
+              "preparation_time_minutes": 20,
+              "ingredients": ["chicken breast", "mole sauce", "chocolate", "dried chilies", "rice", "beans", "sesame seeds"],
+              "allergens": ["chicken", "nuts", "sesame"],
+              "dietary": {
+                "vegetarian": false,
+                "vegan": false,
+                "gluten_free": true,
+                "dairy_free": true
+              },
+              "calories": 780,
+              "signature_dish": true,
+              "sides_included": ["mexican rice", "refried beans"]
+            },
+            {
+              "item_id": "ent004",
+              "name": "Fajitas",
+              "description": "Sizzling skillet with bell peppers, onions, served with rice, beans, guacamole, sour cream, cheese, tortillas",
+              "price_range": {
+                "chicken": 18.99,
+                "steak": 21.99,
+                "shrimp": 22.99,
+                "combo_two": 24.99,
+                "combo_three": 27.99,
+                "vegetarian": 16.99
+              },
+              "spice_level": 2,
+              "preparation_time_minutes": 20,
+              "ingredients": ["protein choice", "bell peppers", "onions", "rice", "beans", "guacamole", "sour cream", "cheese", "tortillas"],
+              "allergens": ["dairy", "gluten"],
+              "dietary": {
+                "vegetarian": "optional",
+                "vegan": false,
+                "gluten_free": false,
+                "dairy_free": false
+              },
+              "calories": 920,
+              "popular": true,
+              "serves": 1,
+              "sides_included": ["mexican rice", "refried beans", "guacamole", "sour cream", "shredded cheese", "pico de gallo"],
+              "tortilla_choice": ["flour", "corn"]
+            },
+            {
+              "item_id": "ent005",
+              "name": "Chile Relleno",
+              "description": "Roasted poblano pepper stuffed with cheese, coated in egg batter, topped with ranchero sauce, served with rice and beans",
+              "price": 16.99,
+              "spice_level": 2,
+              "preparation_time_minutes": 22,
+              "ingredients": ["poblano pepper", "cheese", "eggs", "ranchero sauce", "rice", "beans"],
+              "allergens": ["dairy", "eggs", "gluten"],
+              "dietary": {
+                "vegetarian": true,
+                "vegan": false,
+                "gluten_free": false,
+                "dairy_free": false
+              },
+              "calories": 650,
+              "sides_included": ["mexican rice", "refried beans"]
+            }
+          ]
+        },
+        {
+          "category_id": "combinations",
+          "name": "Combination Plates",
+          "description": "Mix and match your favorites",
+          "items": [
+            {
+              "item_id": "combo001",
+              "name": "Small Combo (Pick 2)",
+              "description": "Choose two items: taco, enchilada, tamale, chile relleno, or tostada. Served with rice and beans",
+              "price": 15.99,
+              "preparation_time_minutes": 18,
+              "sides_included": ["mexican rice", "refried beans"],
+              "calories": "varies"
+            },
+            {
+              "item_id": "combo002",
+              "name": "Grande Combo (Pick 3)",
+              "description": "Choose three items: taco, enchilada, tamale, chile relleno, or tostada. Served with rice and beans",
+              "price": 18.99,
+              "preparation_time_minutes": 20,
+              "sides_included": ["mexican rice", "refried beans"],
+              "calories": "varies",
+              "popular": true
+            }
+          ]
+        },
+        {
+          "category_id": "sides",
+          "name": "Sides & Extras",
+          "description": "Complement your meal",
+          "items": [
+            {
+              "item_id": "side001",
+              "name": "Mexican Rice",
+              "price": 3.99,
+              "calories": 180,
+              "dietary": {"vegetarian": true, "vegan": true, "gluten_free": true}
+            },
+            {
+              "item_id": "side002",
+              "name": "Refried Beans",
+              "price": 3.99,
+              "calories": 160,
+              "dietary": {"vegetarian": true, "vegan": false, "gluten_free": true}
+            },
+            {
+              "item_id": "side003",
+              "name": "Black Beans",
+              "price": 3.99,
+              "calories": 140,
+              "dietary": {"vegetarian": true, "vegan": true, "gluten_free": true}
+            },
+            {
+              "item_id": "side004",
+              "name": "Chips & Salsa",
+              "price": 5.99,
+              "calories": 220,
+              "dietary": {"vegetarian": true, "vegan": true, "gluten_free": true}
+            },
+            {
+              "item_id": "side005",
+              "name": "Sour Cream",
+              "price": 1.99,
+              "calories": 60
+            },
+            {
+              "item_id": "side006",
+              "name": "Extra Guacamole",
+              "price": 3.99,
+              "calories": 80,
+              "dietary": {"vegetarian": true, "vegan": true, "gluten_free": true}
+            },
+            {
+              "item_id": "side007",
+              "name": "Tortillas (3)",
+              "price": 2.99,
+              "options": ["corn", "flour"],
+              "calories": 150
+            }
+          ]
+        },
+        {
+          "category_id": "desserts",
+          "name": "Desserts",
+          "description": "Sweet endings",
+          "items": [
+            {
+              "item_id": "des001",
+              "name": "Churros",
+              "description": "Fried dough pastry with cinnamon sugar, served with chocolate dipping sauce",
+              "price": 7.99,
+              "quantity": 4,
+              "preparation_time_minutes": 8,
+              "ingredients": ["flour", "sugar", "cinnamon", "chocolate sauce"],
+              "allergens": ["gluten", "dairy", "eggs"],
+              "calories": 380,
+              "popular": true
+            },
+            {
+              "item_id": "des002",
+              "name": "Flan",
+              "description": "Traditional Mexican custard with caramel sauce",
+              "price": 6.99,
+              "preparation_time_minutes": 5,
+              "ingredients": ["eggs", "milk", "sugar", "vanilla"],
+              "allergens": ["dairy", "eggs"],
+              "calories": 320
+            },
+            {
+              "item_id": "des003",
+              "name": "Tres Leches Cake",
+              "description": "Sponge cake soaked in three types of milk, topped with whipped cream",
+              "price": 7.99,
+              "preparation_time_minutes": 5,
+              "ingredients": ["cake", "evaporated milk", "condensed milk", "heavy cream", "whipped cream"],
+              "allergens": ["gluten", "dairy", "eggs"],
+              "calories": 420,
+              "popular": true
+            },
+            {
+              "item_id": "des004",
+              "name": "Fried Ice Cream",
+              "description": "Vanilla ice cream with crispy coating, honey, whipped cream, cherry",
+              "price": 7.99,
+              "preparation_time_minutes": 5,
+              "ingredients": ["ice cream", "corn flakes", "honey", "whipped cream"],
+              "allergens": ["dairy", "gluten", "eggs"],
+              "calories": 450
+            }
+          ]
+        },
+        {
+          "category_id": "beverages",
+          "name": "Beverages",
+          "description": "Drinks to complement your meal",
+          "items": [
+            {
+              "item_id": "bev001",
+              "name": "Horchata",
+              "description": "Traditional rice drink with cinnamon",
+              "price": 3.99,
+              "size": "16oz",
+              "calories": 180,
+              "dietary": {"vegetarian": true, "vegan": false}
+            },
+            {
+              "item_id": "bev002",
+              "name": "Jamaica (Hibiscus Tea)",
+              "description": "Sweet hibiscus iced tea",
+              "price": 3.99,
+              "size": "16oz",
+              "calories": 90,
+              "dietary": {"vegetarian": true, "vegan": true}
+            },
+            {
+              "item_id": "bev003",
+              "name": "Tamarindo",
+              "description": "Sweet and tangy tamarind drink",
+              "price": 3.99,
+              "size": "16oz",
+              "calories": 110,
+              "dietary": {"vegetarian": true, "vegan": true}
+            },
+            {
+              "item_id": "bev004",
+              "name": "Mexican Coke",
+              "description": "Imported Coca-Cola made with cane sugar",
+              "price": 3.50,
+              "size": "12oz bottle",
+              "calories": 150
+            },
+            {
+              "item_id": "bev005",
+              "name": "Soft Drinks",
+              "description": "Coke, Diet Coke, Sprite, Dr Pepper",
+              "price": 2.99,
+              "size": "16oz",
+              "refills": "free"
+            },
+            {
+              "item_id": "bev006",
+              "name": "Coffee",
+              "description": "Fresh brewed coffee",
+              "price": 2.50,
+              "refills": "free",
+              "calories": 5
+            },
+            {
+              "item_id": "bev007",
+              "name": "Iced Tea",
+              "description": "Freshly brewed black tea",
+              "price": 2.99,
+              "size": "16oz",
+              "refills": "free",
+              "sweetened_options": ["sweet", "unsweet"]
+            }
+          ]
+        },
+        {
+          "category_id": "alcohol",
+          "name": "Alcoholic Beverages",
+          "description": "Must be 21+ to order",
+          "age_restriction": 21,
+          "items": [
+            {
+              "item_id": "alc001",
+              "name": "House Margarita",
+              "description": "Classic margarita with tequila, lime, triple sec",
+              "prices": {
+                "regular": 8.99,
+                "large": 12.99,
+                "pitcher": 32.99
+              },
+              "flavors": ["lime", "strawberry", "mango", "peach"],
+              "frozen_or_rocks": true
+            },
+            {
+              "item_id": "alc002",
+              "name": "Premium Margarita",
+              "description": "Made with premium tequila and fresh ingredients",
+              "prices": {
+                "regular": 11.99,
+                "large": 15.99
+              },
+              "flavors": ["lime", "strawberry", "mango", "peach", "jalapeño"],
+              "frozen_or_rocks": true,
+              "tequila_upgrade_available": true
+            },
+            {
+              "item_id": "alc003",
+              "name": "Beer",
+              "types": [
+                {"name": "Corona", "price": 5.99, "origin": "Mexico"},
+                {"name": "Modelo Especial", "price": 5.99, "origin": "Mexico"},
+                {"name": "Pacifico", "price": 5.99, "origin": "Mexico"},
+                {"name": "Dos Equis", "price": 5.99, "origin": "Mexico"},
+                {"name": "Tecate", "price": 4.99, "origin": "Mexico"},
+                {"name": "Domestic Drafts", "price": 4.50, "origin": "USA"}
+              ]
+            },
+            {
+              "item_id": "alc004",
+              "name": "Michelada",
+              "description": "Beer cocktail with lime, hot sauce, spices, rim salt",
+              "price": 7.99
+            },
+            {
+              "item_id": "alc005",
+              "name": "Tequila Shots",
+              "types": [
+                {"category": "Silver", "price": 6.99},
+                {"category": "Reposado", "price": 8.99},
+                {"category": "Añejo", "price": 12.99}
+              ]
+            },
+            {
+              "item_id": "alc006",
+              "name": "Wine",
+              "types": [
+                {"name": "House Red", "price": 7.99, "size": "glass"},
+                {"name": "House White", "price": 7.99, "size": "glass"},
+                {"name": "Sangria", "price": 8.99, "size": "glass"}
+              ]
+            }
+          ]
+        },
+        {
+          "category_id": "kids",
+          "name": "Kids Menu",
+          "description": "For children 12 and under",
+          "age_limit": 12,
+          "items": [
+            {
+              "item_id": "kid001",
+              "name": "Kids Cheese Quesadilla",
+              "description": "Flour tortilla with melted cheese, served with rice and beans",
+              "price": 7.99,
+              "calories": 420,
+              "includes_drink": true
+            },
+            {
+              "item_id": "kid002",
+              "name": "Kids Taco",
+              "description": "One soft or crispy taco with choice of chicken or beef, served with rice and beans",
+              "price": 7.99,
+              "calories": 380,
+              "includes_drink": true
+            },
+            {
+              "item_id": "kid003",
+              "name": "Kids Chicken Tenders",
+              "description": "Breaded chicken tenders with fries",
+              "price": 7.99,
+              "calories": 450,
+              "includes_drink": true
+            },
+            {
+              "item_id": "kid004",
+              "name": "Kids Nachos",
+              "description": "Chips with melted cheese",
+              "price": 6.99,
+              "calories": 350,
+              "includes_drink": true
+            }
+          ],
+          "drink_options": ["milk", "juice", "soft drink"]
+        }
+      ]
+    },
+    
+    "services": {
+      "dine_in": {
+        "available": true,
+        "seating_capacity": 120,
+        "wait_time_display": true,
+        "reservations": {
+          "accepted": true,
+          "party_size_min": 1,
+          "party_size_max": 20,
+          "advance_booking_days": 30,
+          "booking_methods": ["phone", "website", "walk-in"],
+          "cancellation_policy": "Please cancel at least 2 hours in advance"
+        },
+        "seating_options": {
+          "indoor": true,
+          "outdoor_patio": true,
+          "bar_seating": true,
+          "high_chairs_available": true,
+          "booths_available": true
+        }
+      },
+      "takeout": {
+        "available": true,
+        "ordering_methods": ["phone", "website", "in-person"],
+        "estimated_ready_time_minutes": 20,
+        "packaging_fee": 0,
+        "curbside_pickup": true
+      },
+      "delivery": {
+        "available": true,
+        "in_house_delivery": false,
+        "third_party_platforms": [
+          {"name": "Uber Eats", "url": "https://ubereats.com"},
+          {"name": "DoorDash", "url": "https://doordash.com"},
+          {"name": "Grubhub", "url": "https://grubhub.com"}
+        ],
+        "delivery_radius_miles": 5,
+        "minimum_order": 15.00,
+        "estimated_delivery_time_minutes": 45
+      },
+      "catering": {
+        "available": true,
+        "minimum_order": 100.00,
+        "advance_notice_hours": 48,
+        "party_size_min": 10,
+        "party_size_max": 200,
+        "contact": {
+          "phone": "+1-555-0123",
+          "email": "catering@casaguadalajara.com"
+        },
+        "menu_packages": [
+          {
+            "package_id": "cat001",
+            "name": "Taco Bar",
+            "price_per_person": 18.99,
+            "minimum_guests": 10,
+            "includes": ["choice of 3 proteins", "tortillas", "rice", "beans", "guacamole", "sour cream", "cheese", "salsa", "chips"],
+            "protein_options": ["chicken", "carnitas", "carne asada", "al pastor", "vegetarian"]
+          },
+          {
+            "package_id": "cat002",
+            "name": "Fajita Fiesta",
+            "price_per_person": 22.99,
+            "minimum_guests": 10,
+            "includes": ["choice of 2 proteins", "grilled peppers and onions", "tortillas", "rice", "beans", "guacamole", "sour cream", "cheese", "pico de gallo"],
+            "protein_options": ["chicken", "steak", "shrimp"]
+          },
+          {
+            "package_id": "cat003",
+            "name": "Enchilada Platter",
+            "price_per_person": 19.99,
+            "minimum_guests": 10,
+            "includes": ["assorted enchiladas", "rice", "beans", "salad"],
+            "enchilada_types": ["chicken verde", "beef red sauce", "cheese"]
+          }
+        ]
+      },
+      "private_events": {
+        "available": true,
+        "private_room_capacity": 40,
+        "full_restaurant_buyout": true,
+        "full_restaurant_capacity": 120,
+        "event_types": ["birthdays", "corporate events", "rehearsal dinners", "graduations", "anniversaries"],
+        "amenities": ["sound system", "projector available", "custom menu options", "decorations allowed"],
+        "advance_booking_days": 60,
+        "contact": {
+          "phone": "+1-555-0123",
+          "email": "events@casaguadalajara.com"
+        }
+      }
+    },
+    
+    "payment_methods": {
+      "accepted": ["cash", "visa", "mastercard", "american express", "discover", "apple pay", "google pay"],
+      "split_checks": true,
+      "tips": {
+        "suggested_percentages": [15, 18, 20],
+        "auto_gratuity": {
+          "applies_to_party_size": 6,
+          "percentage": 18
+        }
+      }
+    },
+    
+    "policies": {
+      "age_restrictions": {
+        "bar_area_minimum_age": 21,
+        "alcohol_service_minimum_age": 21,
+        "minors_allowed_dining_room": true
+      },
+      "dress_code": "casual",
+      "smoking": {
+        "indoor": false,
+        "outdoor_patio": false,
+        "designated_area": false
+      },
+      "pets": {
+        "indoor": false,
+        "outdoor_patio": true,
+        "service_animals": true,
+        "pet_menu_available": false
+      },
+      "large_parties": {
+        "definition": "6 or more guests",
+        "advance_notice_required": true,
+        "auto_gratuity": 18,
+        "separate_checks_limit": 4
+      },
+      "birthday_celebrations": {
+        "welcome": true,
+        "complimentary_dessert": true,
+        "singing": true,
+        "outside_cake_allowed": true,
+        "cake_cutting_fee": 0
+      },
+      "dietary_accommodations": {
+        "vegetarian_options": true,
+        "vegan_options": true,
+        "gluten_free_options": true,
+        "allergy_friendly": true,
+        "modification_requests": "We accommodate most dietary restrictions. Please inform your server of any allergies or dietary needs."
+      },
+      "leftovers": {
+        "takeout_containers_provided": true,
+        "charge": false
+      }
+    },
+    
+    "loyalty_program": {
+      "available": true,
+      "name": "Casa Rewards",
+      "enrollment": {
+        "cost": "free",
+        "methods": ["in-person", "website", "mobile app"]
+      },
+      "benefits": {
+        "points_per_dollar": 1,
+        "points_redemption": "100 points = $10 off",
+        "birthday_reward": "$15 off",
+        "sign_up_bonus": "Free appetizer",
+        "exclusive_offers": true,
+        "early_access_events": true
+      }
+    },
+    
+    "gift_cards": {
+      "available": true,
+      "purchase_locations": ["in-restaurant", "website"],
+      "denominations": [25, 50, 100, "custom"],
+      "expiration": "no expiration",
+      "reload": false,
+      "check_balance": ["in-restaurant", "phone", "website"]
+    },
+    
+    "health_and_safety": {
+      "health_score": "A",
+      "last_inspection_date": "2024-10-15",
+      "food_handler_certified": true,
+      "allergen_information_available": true,
+      "hand_sanitizer_available": true,
+      "cleaning_protocols": "High-touch surfaces cleaned hourly. Kitchen deep-cleaned daily.",
+      "food_safety_certified": true
+    },
+    
+    "amenities": {
+      "wifi": {
+        "available": true,
+        "password_required": true,
+        "password": "ask server"
+      },
+      "restrooms": {
+        "available": true,
+        "accessible": true,
+        "changing_table": true,
+        "gender_neutral": false
+      },
+      "parking": {
+        "available": true,
+        "type": "street and lot",
+        "cost": "free after 6pm",
+        "valet": false
+      },
+      "outdoor_seating": {
+        "available": true,
+        "heated": true,
+        "covered": true,
+        "capacity": 30
+      },
+      "bar": {
+        "available": true,
+        "full_bar": true,
+        "happy_hour": true,
+        "bar_menu": true
+      },
+      "music": {
+        "live_music": true,
+        "live_music_schedule": "Friday and Saturday nights, 7pm-10pm",
+        "background_music": true,
+        "music_style": "Traditional Mexican, mariachi"
+      },
+      "tvs": {
+        "available": true,
+        "quantity": 4,
+        "sports": true
+      }
+    },
+    
+    "staff_and_management": {
+      "owner": "Maria & Carlos Hernandez",
+      "head_chef": "Chef Antonio Ramirez",
+      "general_manager": "Sofia Martinez",
+      "staff_size": 45,
+      "hiring": {
+        "currently_hiring": true,
+        "positions_available": ["servers", "line cooks", "dishwashers"],
+        "application_method": "in-person or email to jobs@casaguadalajara.com"
+      }
+    },
+    
+    "sustainability": {
+      "practices": [
+        "Locally sourced ingredients when possible",
+        "Compostable takeout containers",
+        "Recycling program",
+        "Energy-efficient kitchen equipment",
+        "Minimal food waste program"
+      ],
+      "local_suppliers": true,
+      "organic_options": true
+    },
+    
+    "reviews_and_ratings": {
+      "google": {
+        "rating": 4.7,
+        "reviews_count": 1243,
+        "url": "https://maps.google.com/casaguadalajara"
+      },
+      "yelp": {
+        "rating": 4.5,
+        "reviews_count": 892,
+        "url": "https://yelp.com/casaguadalajara"
+      },
+      "tripadvisor": {
+        "rating": 4.5,
+        "reviews_count": 567,
+        "url": "https://tripadvisor.com/casaguadalajara"
+      }
+    },
+    
+    "awards_and_recognition": [
+      {
+        "award": "Best Mexican Restaurant",
+        "organization": "San Diego Restaurant Association",
+        "year": 2023
+      },
+      {
+        "award": "Top 10 Tacos in San Diego",
+        "organization": "San Diego Magazine",
+        "year": 2024
+      },
+      {
+        "award": "Certificate of Excellence",
+        "organization": "TripAdvisor",
+        "year": 2022
+      }
+    ],
+    
+    "faq": [
+      {
+        "question": "Do you take reservations?",
+        "answer": "Yes, we accept reservations for parties of all sizes. You can book by phone, through our website, or walk in. We recommend reservations for parties of 6 or more, especially on weekends.",
+        "category": "reservations"
+      },
+      {
+        "question": "What are your hours?",
+        "answer": "Monday-Thursday: 11am-10pm, Friday: 11am-11pm, Saturday: 10am-11pm, Sunday: 10am-9pm. We offer brunch on weekends from 10am-2pm and happy hour Monday-Friday from 3pm-6pm.",
+        "category": "hours"
+      },
+      {
+        "question": "Do you offer gluten-free options?",
+        "answer": "Yes, we have many gluten-free options including corn tortilla tacos, grilled meats, rice, beans, and several entrees. Please inform your server of any dietary restrictions and we'll be happy to accommodate you.",
+        "category": "dietary"
+      },
+      {
+        "question": "Is there parking available?",
+        "answer": "Yes, street parking is available and free after 6pm. There is also a paid parking lot adjacent to the restaurant.",
+        "category": "parking"
+      },
+      {
+        "question": "Do you have vegetarian/vegan options?",
+        "answer": "Yes, we have several vegetarian and vegan options including vegetarian tacos, grilled vegetable dishes, guacamole, beans, rice, and more. Please ask your server for recommendations.",
+        "category": "dietary"
+      },
+      {
+        "question": "Do you offer delivery?",
+        "answer": "Yes, we partner with Uber Eats, DoorDash, and Grubhub for delivery. We also offer takeout with curbside pickup if you order by phone or through our website.",
+        "category": "service"
+      },
+      {
+        "question": "Can you accommodate large parties?",
+        "answer": "Yes, we can accommodate parties up to 120 guests with a full restaurant buyout, or up to 40 guests in our private dining room. Please contact us at least 2-3 weeks in advance for large parties.",
+        "category": "events"
+      },
+      {
+        "question": "Do you have a kids menu?",
+        "answer": "Yes, we have a kids menu for children 12 and under with quesadillas, tacos, chicken tenders, and nachos. All kids meals include rice, beans or fries, and a drink.",
+        "category": "menu"
+      },
+      {
+        "question": "Is the restaurant wheelchair accessible?",
+        "answer": "Yes, we are fully wheelchair accessible with accessible parking, entrances, restrooms, and seating.",
+        "category": "accessibility"
+      },
+      {
+        "question": "Do you allow dogs?",
+        "answer": "Yes, well-behaved dogs are welcome on our outdoor patio. Service animals are welcome throughout the restaurant.",
+        "category": "pets"
+      },
+      {
+        "question": "Can I bring my own cake for a birthday?",
+        "answer": "Yes, you're welcome to bring your own cake for celebrations. There is no cake cutting fee. We also provide a complimentary dessert for the birthday person.",
+        "category": "celebrations"
+      },
+      {
+        "question": "Do you do catering?",
+        "answer": "Yes, we offer catering for events of 10-200 people. We have several package options including taco bars, fajita platters, and enchilada platters. Please contact us at least 48 hours in advance.",
+        "category": "catering"
+      },
+      {
+        "question": "What payment methods do you accept?",
+        "answer": "We accept cash, all major credit cards (Visa, Mastercard, American Express, Discover), Apple Pay, and Google Pay. We can split checks and accept multiple forms of payment.",
+        "category": "payment"
+      },
+      {
+        "question": "Do you have happy hour?",
+        "answer": "Yes, happy hour is Monday-Friday from 3pm-6pm with discounted appetizers and drinks.",
+        "category": "specials"
+      },
+      {
+        "question": "Is there a dress code?",
+        "answer": "No, we have a casual dress code. Come as you are and enjoy!",
+        "category": "policies"
+      },
+      {
+        "question": "Do you have WiFi?",
+        "answer": "Yes, we offer free WiFi to our guests. Please ask your server for the password.",
+        "category": "amenities"
+      },
+      {
+        "question": "Can I make substitutions on menu items?",
+        "answer": "Yes, we're happy to accommodate reasonable substitutions and modifications. Please let your server know your preferences and any dietary restrictions.",
+        "category": "menu"
+      },
+      {
+        "question": "Do you serve alcohol?",
+        "answer": "Yes, we have a full bar with margaritas, beer, wine, and tequila. You must be 21+ to order alcoholic beverages.",
+        "category": "alcohol"
+      },
+      {
+        "question": "How spicy is your food?",
+        "answer": "Our menu items are marked with spice levels from 0-3. Most dishes are mild to medium, and we can adjust the spice level to your preference. Just ask your server!",
+        "category": "menu"
+      },
+      {
+        "question": "Do you have live music?",
+        "answer": "Yes, we have live mariachi music on Friday and Saturday nights from 7pm-10pm.",
+        "category": "entertainment"
+      }
+    ],
+    
+    "special_events": [
+      {
+        "event_name": "Taco Tuesday",
+        "day": "tuesday",
+        "description": "$2.50 tacos all day",
+        "recurring": true
+      },
+      {
+        "event_name": "Margarita Monday",
+        "day": "monday",
+        "description": "$5 house margaritas",
+        "recurring": true
+      },
+      {
+        "event_name": "Cinco de Mayo",
+        "date": "05-05",
+        "description": "All-day celebration with extended hours, live music, and special menu items",
+        "recurring": true,
+        "annual": true
+      },
+      {
+        "event_name": "Dia de los Muertos",
+        "date": "11-01",
+        "description": "Traditional Day of the Dead celebration with decorated altar and special dishes",
+        "recurring": true,
+        "annual": true
+      }
+    ],
+    
+    "about": {
+      "story": "Casa Guadalajara was founded in 1998 by Maria and Carlos Hernandez, who immigrated from Guadalajara, Mexico with a dream of sharing their family's authentic recipes with their new community. For over 25 years, we've been serving traditional Mexican cuisine made with love, fresh ingredients, and recipes passed down through generations. Our restaurant has become a gathering place for families, friends, and anyone who appreciates authentic Mexican flavors.",
+      "mission": "To provide our community with authentic Mexican cuisine in a warm, welcoming atmosphere where every guest feels like family.",
+      "values": ["authenticity", "quality", "family", "community", "tradition"]
+    },
+    
+    "press_and_media": {
+      "featured_in": [
+        {
+          "publication": "San Diego Magazine",
+          "article": "10 Best Tacos in San Diego",
+          "date": "2024-03",
+          "url": "https://sandiegomagazine.com/best-tacos"
+        },
+        {
+          "publication": "Food & Wine",
+          "article": "Best Mexican Restaurants in California",
+          "date": "2023-08",
+          "url": "https://foodandwine.com/ca-mexican"
+        }
+      ],
+      "media_contact": {
+        "name": "Sofia Martinez",
+        "email": "media@casaguadalajara.com",
+        "phone": "+1-555-0123"
+      }
+    },
+    
+    "careers": {
+      "why_work_here": [
+        "Competitive pay and tips",
+        "Flexible scheduling",
+        "Employee meal discounts",
+        "Opportunities for advancement",
+        "Family-like work environment"
+      ],
+      "benefits": {
+        "full_time": ["health insurance", "paid time off", "401k", "employee meals"],
+        "part_time": ["flexible schedule", "employee meal discount", "tips"]
+      },
+      "how_to_apply": "Apply in person Monday-Friday 2pm-4pm, or email resume to jobs@casaguadalajara.com"
+    }
+  }
+}

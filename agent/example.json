@@ -1,0 +1,1089 @@
+{
+  "metadata": {
+    "version": "2.0",
+    "last_updated": "2025-11-16",
+    "total_entries": 130,
+    "language": "es-MX",
+    "business_type": "cafeteria",
+    "embedding_model_recommended": "text-embedding-ada-002 or multilingual-e5-large"
+  },
+  "faq_entries": [
+    {
+      "id": "faq_001",
+      "question": "¿Cuáles son los horarios de apertura de la cafetería?",
+      "answer": "La cafetería opera en dos turnos: turno matutino de 7:00 a.m. a 2:00 p.m. y turno vespertino de 6:00 p.m. a 10:30 p.m. Estos horarios están diseñados para aprovechar los momentos de mayor afluencia laboral y escolar, y pueden ajustarse según la demanda o eventos especiales.",
+      "category": "horarios",
+      "keywords": ["horarios", "apertura", "turnos", "abierto", "cerrado"],
+      "variations": ["¿A qué hora abren?", "¿Qué horario tienen?", "¿Cuándo está abierta la cafetería?"]
+    },
+    {
+      "id": "faq_002",
+      "question": "¿Abren entre las 2:00 p.m. y las 6:00 p.m.?",
+      "answer": "No, la cafetería cierra entre las 2:00 p.m. y las 6:00 p.m. Abrimos en turno matutino hasta las 2:00 p.m. y luego reabrimos en turno vespertino a las 6:00 p.m. Este horario intermedio está cerrado para preparación y descanso del personal.",
+      "category": "horarios",
+      "keywords": ["cerrado", "tarde", "intermedio", "entre turnos"],
+      "variations": ["¿Por qué cierran en la tarde?", "¿Están abiertos toda la tarde?"]
+    },
+    {
+      "id": "faq_003",
+      "question": "¿Cuánto cuesta un café americano?",
+      "answer": "El café americano tiene un precio estimado de $35 MXN. Es una de nuestras bebidas calientes más populares y está disponible durante todo el horario de operación.",
+      "category": "precios_bebidas_calientes",
+      "keywords": ["café americano", "precio", "costo", "$35"],
+      "variations": ["¿Cuál es el precio del café americano?", "¿A cuánto el americano?"]
+    },
+    {
+      "id": "faq_004",
+      "question": "¿Qué bebidas calientes ofrecen y cuáles son sus precios?",
+      "answer": "Ofrecemos una variedad de bebidas calientes: Café americano ($35), Espresso ($30), Café con leche ($40), Capuchino ($45), Latte ($48), Chocolate caliente ($42) y Tés naturales o de bolsita ($30). Todos los precios son estimados y están en pesos mexicanos.",
+      "category": "precios_bebidas_calientes",
+      "keywords": ["bebidas calientes", "café", "té", "chocolate", "precios", "menú"],
+      "variations": ["¿Qué cafés tienen?", "¿Venden chocolate caliente?", "Opciones de bebidas calientes"]
+    },
+    {
+      "id": "faq_005",
+      "question": "¿Cuál es la bebida caliente más económica?",
+      "answer": "La bebida caliente más económica es el Espresso a $30 MXN, seguido por los Tés naturales o de bolsita también a $30 MXN. Son excelentes opciones si buscas algo delicioso a buen precio.",
+      "category": "precios_bebidas_calientes",
+      "keywords": ["económico", "barato", "precio bajo", "espresso", "té"],
+      "variations": ["¿Qué es lo más barato caliente?", "Bebida caliente económica"]
+    },
+    {
+      "id": "faq_006",
+      "question": "¿Tienen frappés y qué sabores manejan?",
+      "answer": "Sí, tenemos frappés en cuatro sabores: vainilla, moka, oreo y caramelo. El precio estimado es de $55 MXN. Son bebidas frías perfectas para cualquier momento del día.",
+      "category": "precios_bebidas_frias",
+      "keywords": ["frappé", "sabores", "vainilla", "moka", "oreo", "caramelo", "$55"],
+      "variations": ["¿Qué frappés tienen?", "Sabores de frappé", "¿Venden frappé?"]
+    },
+    {
+      "id": "faq_007",
+      "question": "¿Qué bebidas frías tienen disponibles?",
+      "answer": "Nuestras bebidas frías incluyen: Frappé en 4 sabores ($55), Café frío o iced coffee ($45), Té helado casero ($35) y Smoothies o licuados de plátano, fresa o mango ($50). Todas son preparadas frescas diariamente.",
+      "category": "precios_bebidas_frias",
+      "keywords": ["bebidas frías", "frappé", "café frío", "smoothie", "té helado"],
+      "variations": ["Opciones frías", "¿Qué tienen frío?", "Bebidas heladas"]
+    },
+    {
+      "id": "faq_008",
+      "question": "¿Cuánto cuesta un smoothie y qué sabores hay?",
+      "answer": "Los smoothies o licuados cuestan $50 MXN y están disponibles en tres sabores: plátano, fresa y mango. Son preparados con fruta natural y son una opción refrescante y nutritiva.",
+      "category": "precios_bebidas_frias",
+      "keywords": ["smoothie", "licuado", "precio", "sabores", "plátano", "fresa", "mango"],
+      "variations": ["¿Venden smoothies?", "Precio de licuados", "¿Qué licuados tienen?"]
+    },
+    {
+      "id": "faq_009",
+      "question": "¿Tienen panadería y postres?",
+      "answer": "Sí, contamos con una sección de panadería y postres que incluye: Croissant simple o relleno ($25-$35), Galletas caseras ($20), Brownie ($30), Panqué ($28), Pan dulce ($22) y Pastel individual o rebanada ($45). Todo se prepara con ingredientes frescos.",
+      "category": "precios_panaderia",
+      "keywords": ["panadería", "postres", "croissant", "galletas", "brownie", "pastel"],
+      "variations": ["¿Qué postres tienen?", "¿Venden pan?", "Opciones de panadería"]
+    },
+    {
+      "id": "faq_010",
+      "question": "¿Cuánto cuesta un croissant?",
+      "answer": "Los croissants tienen un precio estimado de $25 a $35 MXN, dependiendo si es simple o relleno. Son horneados frescos y son perfectos para acompañar tu café.",
+      "category": "precios_panaderia",
+      "keywords": ["croissant", "precio", "$25", "$35", "simple", "relleno"],
+      "variations": ["¿A cuánto el croissant?", "Precio de croissant relleno"]
+    },
+    {
+      "id": "faq_011",
+      "question": "¿Cuál es el postre más económico?",
+      "answer": "El postre más económico son las Galletas caseras a $20 MXN, seguidas por el Pan dulce a $22 MXN. Ambas son opciones deliciosas y accesibles para acompañar tu bebida.",
+      "category": "precios_panaderia",
+      "keywords": ["económico", "barato", "galletas", "pan dulce", "$20", "$22"],
+      "variations": ["¿Qué postre es más barato?", "Postre económico"]
+    },
+    {
+      "id": "faq_012",
+      "question": "¿Venden comida o solo bebidas y postres?",
+      "answer": "Además de bebidas y postres, ofrecemos snacks y alimentos ligeros como: Sándwiches de jamón, atún o pollo ($45), Wraps de jamón, pollo o vegetales ($50), Molletes ($40), Yogur con granola y fruta ($38) y Ensalada fría pequeña ($45).",
+      "category": "precios_snacks",
+      "keywords": ["comida", "snacks", "alimentos", "sándwich", "wraps", "molletes"],
+      "variations": ["¿Tienen comida?", "¿Qué puedo comer?", "Opciones de alimentos"]
+    },
+    {
+      "id": "faq_013",
+      "question": "¿Cuánto cuesta un sándwich y qué tipos tienen?",
+      "answer": "Los sándwiches cuestan $45 MXN y están disponibles en tres variedades: jamón, atún y pollo. Son una opción sustanciosa y perfecta para un almuerzo ligero o snack.",
+      "category": "precios_snacks",
+      "keywords": ["sándwich", "precio", "$45", "jamón", "atún", "pollo"],
+      "variations": ["¿A cuánto los sándwiches?", "¿Qué sándwiches tienen?", "Tipos de sándwich"]
+    },
+    {
+      "id": "faq_014",
+      "question": "¿Tienen opciones vegetarianas?",
+      "answer": "Sí, ofrecemos wraps de vegetales ($50), ensalada fría pequeña ($45) y yogur con granola y fruta ($38). También algunos de nuestros postres y todas las bebidas son opciones vegetarianas.",
+      "category": "precios_snacks",
+      "keywords": ["vegetariano", "vegetales", "ensalada", "yogur", "sin carne"],
+      "variations": ["¿Hay comida sin carne?", "Opciones vegetarianas", "¿Qué puedo comer si soy vegetariano?"]
+    },
+    {
+      "id": "faq_015",
+      "question": "¿Cuánto cuestan los wraps?",
+      "answer": "Los wraps tienen un precio de $50 MXN y están disponibles en tres variedades: jamón, pollo y vegetales. Son una opción fresca y deliciosa para tu comida.",
+      "category": "precios_snacks",
+      "keywords": ["wraps", "precio", "$50", "jamón", "pollo", "vegetales"],
+      "variations": ["¿A cuánto los wraps?", "Precio de wraps", "¿Qué wraps tienen?"]
+    },
+    {
+      "id": "faq_016",
+      "question": "¿Qué son molletes y cuánto cuestan?",
+      "answer": "Los molletes son $40 MXN. Son un platillo tradicional mexicano hecho con pan bolillo, frijoles refritos y queso gratinado, perfectos para el desayuno o como snack.",
+      "category": "precios_snacks",
+      "keywords": ["molletes", "precio", "$40", "tradicional", "mexicano"],
+      "variations": ["¿Cuánto cuestan los molletes?", "¿Tienen molletes?"]
+    },
+    {
+      "id": "faq_017",
+      "question": "¿Cuál es el rango de precios general del menú?",
+      "answer": "Nuestros precios van desde $20 (galletas caseras) hasta $55 (frappés). La mayoría de bebidas calientes están entre $30-$48, bebidas frías $35-$55, panadería $20-$45, y snacks $38-$50. Todos los precios son estimados en pesos mexicanos.",
+      "category": "precios_generales",
+      "keywords": ["precios", "rango", "económico", "costo", "menú general"],
+      "variations": ["¿Qué tan caro es?", "¿Cuánto gastaría?", "Rango de precios"]
+    },
+    {
+      "id": "faq_018",
+      "question": "¿Los precios incluyen IVA?",
+      "answer": "Los precios mostrados son estimados. Te recomendamos confirmar en el momento de tu compra si incluyen IVA o si este se agrega por separado. Nuestro personal estará encantado de aclararte cualquier duda sobre el precio final.",
+      "category": "precios_generales",
+      "keywords": ["IVA", "impuestos", "precio final", "incluye"],
+      "variations": ["¿El IVA está incluido?", "¿Hay que pagar impuestos adicionales?"]
+    },
+    {
+      "id": "faq_019",
+      "question": "¿Puedo pagar con tarjeta?",
+      "answer": "Te recomendamos confirmar los métodos de pago aceptados directamente en la cafetería. Muchos establecimientos similares aceptan efectivo y tarjetas de débito/crédito, así como pagos digitales.",
+      "category": "pagos",
+      "keywords": ["tarjeta", "pago", "métodos de pago", "débito", "crédito"],
+      "variations": ["¿Aceptan tarjetas?", "¿Cómo puedo pagar?", "Formas de pago"]
+    },
+    {
+      "id": "faq_020",
+      "question": "¿Aceptan pagos digitales como transferencias o apps?",
+      "answer": "Para conocer los métodos de pago digitales disponibles (transferencias, apps móviles, etc.), te sugerimos preguntar directamente en el establecimiento, ya que estos servicios pueden variar.",
+      "category": "pagos",
+      "keywords": ["pago digital", "transferencia", "apps", "móvil", "electrónico"],
+      "variations": ["¿Puedo pagar por transferencia?", "¿Aceptan apps de pago?"]
+    },
+    {
+      "id": "faq_021",
+      "question": "¿Dan factura electrónica?",
+      "answer": "Para consultas sobre facturación electrónica, requisitos fiscales y proceso para solicitar tu factura, te recomendamos preguntar en el momento del pago y proporcionar tus datos fiscales.",
+      "category": "pagos",
+      "keywords": ["factura", "facturación", "electrónica", "fiscal", "RFC"],
+      "variations": ["¿Puedo facturar?", "¿Cómo pido mi factura?", "¿Facturan?"]
+    },
+    {
+      "id": "faq_022",
+      "question": "¿Dan propina los clientes y es obligatoria?",
+      "answer": "La propina en México es común pero no obligatoria en cafeterías. Si deseas dejar propina por buen servicio, generalmente se acostumbra 10-15%. Puedes preguntar al personal si tienen un sistema de propinas.",
+      "category": "pagos",
+      "keywords": ["propina", "tip", "obligatoria", "servicio", "voluntaria"],
+      "variations": ["¿Dejo propina?", "¿Cuánto de propina?", "¿Es obligatorio dar propina?"]
+    },
+    {
+      "id": "faq_023",
+      "question": "¿Tienen servicio de WiFi gratis?",
+      "answer": "Para información sobre WiFi y otros servicios como internet gratis, te recomendamos consultar directamente en la cafetería, ya que muchos establecimientos ofrecen este servicio a sus clientes.",
+      "category": "servicios",
+      "keywords": ["WiFi", "internet", "gratis", "conexión", "wireless"],
+      "variations": ["¿Hay WiFi?", "¿Puedo conectarme a internet?", "¿Tienen internet?"]
+    },
+    {
+      "id": "faq_024",
+      "question": "¿Puedo llevar mi laptop para trabajar o estudiar?",
+      "answer": "La cafetería está diseñada para aprovechar horarios laborales y escolares, por lo que es un espacio ideal para trabajar o estudiar. Te sugerimos confirmar disponibilidad de mesas y enchufes directamente en el establecimiento.",
+      "category": "servicios",
+      "keywords": ["laptop", "trabajar", "estudiar", "espacio", "mesas"],
+      "variations": ["¿Puedo estudiar ahí?", "¿Es buen lugar para trabajar?", "¿Hay espacio para laptops?"]
+    },
+    {
+      "id": "faq_025",
+      "question": "¿Tienen enchufes para cargar dispositivos?",
+      "answer": "Para información sobre disponibilidad de enchufes y facilidades para cargar dispositivos electrónicos, te recomendamos preguntar al personal de la cafetería.",
+      "category": "servicios",
+      "keywords": ["enchufes", "cargar", "dispositivos", "electricidad", "corriente"],
+      "variations": ["¿Puedo cargar mi celular?", "¿Hay tomas de corriente?"]
+    },
+    {
+      "id": "faq_026",
+      "question": "¿Hacen pedidos para llevar?",
+      "answer": "Te sugerimos confirmar directamente con la cafetería si manejan servicio para llevar (take away). La mayoría de cafeterías ofrecen esta opción para tu conveniencia.",
+      "category": "servicios",
+      "keywords": ["para llevar", "take away", "pedidos", "empacar"],
+      "variations": ["¿Puedo ordenar para llevar?", "¿Hacen take away?", "¿Empacan comida?"]
+    },
+    {
+      "id": "faq_027",
+      "question": "¿Tienen servicio a domicilio o delivery?",
+      "answer": "Para información sobre servicio a domicilio o delivery, te recomendamos contactar directamente a la cafetería. Muchos establecimientos trabajan con plataformas de entrega o tienen servicio propio.",
+      "category": "servicios",
+      "keywords": ["domicilio", "delivery", "entrega", "envío", "reparto"],
+      "variations": ["¿Entregan a domicilio?", "¿Hacen entregas?", "¿Tienen delivery?"]
+    },
+    {
+      "id": "faq_028",
+      "question": "¿Puedo hacer reservaciones o apartar mesas?",
+      "answer": "Para consultas sobre reservaciones, mesas apartadas o disponibilidad de espacio, te sugerimos contactar directamente a la cafetería, especialmente si planeas visitar con un grupo grande.",
+      "category": "servicios",
+      "keywords": ["reservaciones", "apartar", "mesas", "reservar", "grupos"],
+      "variations": ["¿Puedo reservar mesa?", "¿Hacen reservaciones?", "¿Se puede apartar lugar?"]
+    },
+    {
+      "id": "faq_029",
+      "question": "¿Puedo llamar para hacer un pedido y solo pasar a recogerlo?",
+      "answer": "Te recomendamos contactar directamente a la cafetería para confirmar si aceptan pedidos telefónicos para recoger. Muchos establecimientos ofrecen este servicio para que solo pases, pagues y recojas tu orden lista.",
+      "category": "servicios",
+      "keywords": ["llamar", "pedido telefónico", "recoger", "pick up", "ordenar antes"],
+      "variations": ["¿Puedo ordenar por teléfono y recoger?", "¿Hacen pedidos para recoger?", "Pick up disponible"]
+    },
+    {
+      "id": "faq_030",
+      "question": "¿Abren los fines de semana?",
+      "answer": "Los horarios publicados mencionan que pueden ajustarse según demanda. Para confirmar si abren sábados y domingos, te recomendamos consultar directamente con la cafetería.",
+      "category": "horarios",
+      "keywords": ["fines de semana", "sábado", "domingo", "fin de semana"],
+      "variations": ["¿Abren en fin de semana?", "¿Trabajan sábados?", "Horario de domingo"]
+    },
+    {
+      "id": "faq_031",
+      "question": "¿Abren en días festivos?",
+      "answer": "Los horarios pueden ajustarse según eventos especiales y días festivos. Te sugerimos confirmar con anticipación si habrá operaciones en fechas específicas como Navidad, Año Nuevo u otros días festivos.",
+      "category": "horarios",
+      "keywords": ["días festivos", "feriados", "vacaciones", "eventos especiales"],
+      "variations": ["¿Abren en Navidad?", "Horario en festivos", "¿Trabajan en días feriados?"]
+    },
+    {
+      "id": "faq_032",
+      "question": "¿Por qué tienen dos turnos separados?",
+      "answer": "La cafetería opera en dos turnos (7:00-14:00 y 18:00-22:30) para aprovechar los horarios de mayor afluencia laboral y escolar. Esto permite ofrecer servicio cuando más personas lo necesitan: por la mañana antes y durante el trabajo/escuela, y por la noche después de estas actividades.",
+      "category": "horarios",
+      "keywords": ["dos turnos", "horario dividido", "razón", "por qué"],
+      "variations": ["¿Por qué cierran en la tarde?", "¿Por qué no abren todo el día?"]
+    },
+    {
+      "id": "faq_033",
+      "question": "¿Cuál es el mejor horario para visitarlos sin tanta gente?",
+      "answer": "Los horarios de menor afluencia suelen ser al inicio del turno matutino (7:00-8:30 am) y al final del turno vespertino (después de 9:00 pm). Los momentos más concurridos son típicamente de 8:00-10:00 am y de 6:00-8:00 pm.",
+      "category": "horarios",
+      "keywords": ["menos gente", "tranquilo", "concurrido", "mejor hora"],
+      "variations": ["¿Cuándo hay menos gente?", "¿Cuál es el horario más tranquilo?"]
+    },
+    {
+      "id": "faq_034",
+      "question": "Si voy temprano en la mañana, ¿tienen todo el menú disponible?",
+      "answer": "Al abrir a las 7:00 am, generalmente tenemos disponible el menú completo de bebidas calientes, panadería fresca recién horneada y opciones de desayuno como molletes, sándwiches y yogur. Te recomendamos llegar temprano para la mejor selección de pan del día.",
+      "category": "horarios",
+      "keywords": ["temprano", "mañana", "disponibilidad", "menú completo", "7am"],
+      "variations": ["¿Qué hay disponible a las 7 am?", "¿Tienen todo desde que abren?", "Menú de la mañana"]
+    },
+    {
+      "id": "faq_035",
+      "question": "¿En la noche tienen el mismo menú que en la mañana?",
+      "answer": "El menú es el mismo en ambos turnos. Sin embargo, algunos productos de panadería pueden agotarse durante el día. En el turno vespertino (6:00 pm - 10:30 pm) siempre tenemos disponibles todas las bebidas, snacks, wraps, sándwiches y ensaladas.",
+      "category": "horarios",
+      "keywords": ["noche", "vespertino", "menú", "diferencia", "disponibilidad"],
+      "variations": ["¿Qué hay en la noche?", "¿Tienen lo mismo de noche?", "Menú nocturno"]
+    },
+    {
+      "id": "faq_036",
+      "question": "¿Cierran exactamente a la hora o dejan quedarse un poco más?",
+      "answer": "El horario de cierre es a las 2:00 pm (turno matutino) y 10:30 pm (turno vespertino). Te recomendamos ser considerado y planear salir antes de la hora de cierre para dar tiempo al personal de cerrar. Evita llegar muy cerca de la hora de cierre si planeas quedarte un rato.",
+      "category": "horarios",
+      "keywords": ["hora cierre", "quedarse", "cerrar", "puntual", "consideración"],
+      "variations": ["¿Puedo quedarme después del cierre?", "¿Cierran exacto?", "¿Qué pasa si no termino?"]
+    },
+    {
+      "id": "faq_037",
+      "question": "¿Tienen leche deslactosada o alternativas vegetales?",
+      "answer": "Para información sobre opciones de leche (deslactosada, de almendra, de soya, de avena, etc.), te recomendamos consultar directamente con el personal de la cafetería. Muchos establecimientos ofrecen alternativas para diferentes necesidades dietéticas.",
+      "category": "productos_especiales",
+      "keywords": ["leche", "deslactosada", "vegetal", "almendra", "soya", "avena"],
+      "variations": ["¿Tienen leche de almendra?", "¿Hay leche sin lactosa?", "Alternativas a la leche"]
+    },
+    {
+      "id": "faq_038",
+      "question": "¿Tienen opciones sin azúcar o con endulzantes?",
+      "answer": "Para consultas sobre opciones sin azúcar, endulzantes artificiales o naturales disponibles, te sugerimos preguntar al personal al momento de ordenar. Muchas cafeterías pueden ajustar la cantidad de azúcar o ofrecer alternativas.",
+      "category": "productos_especiales",
+      "keywords": ["sin azúcar", "endulzante", "stevia", "splenda", "dietético"],
+      "variations": ["¿Puedo pedir sin azúcar?", "¿Tienen endulzante?", "¿Hay opciones dietéticas?"]
+    },
+    {
+      "id": "faq_039",
+      "question": "¿Tienen opciones veganas?",
+      "answer": "Los wraps de vegetales, ensalada y algunas bebidas pueden ser opciones veganas, pero te recomendamos confirmar los ingredientes específicos con el personal para asegurarte de que cumplan con tus requerimientos dietéticos.",
+      "category": "productos_especiales",
+      "keywords": ["vegano", "sin productos animales", "plant-based"],
+      "variations": ["¿Qué puedo comer si soy vegano?", "¿Hay comida vegana?"]
+    },
+    {
+      "id": "faq_040",
+      "question": "¿Tienen opciones sin gluten?",
+      "answer": "Para información sobre opciones sin gluten o celiacas, te recomendamos consultar directamente con el personal de la cafetería, ya que ellos pueden informarte sobre los ingredientes específicos de cada producto.",
+      "category": "productos_especiales",
+      "keywords": ["sin gluten", "celíaco", "gluten-free"],
+      "variations": ["¿Tienen comida sin gluten?", "¿Hay opciones para celíacos?"]
+    },
+    {
+      "id": "faq_041",
+      "question": "¿Puedo personalizar mi bebida?",
+      "answer": "Muchas cafeterías permiten personalizar bebidas (extra shot, menos hielo, más/menos dulce, etc.). Te sugerimos consultar las opciones de personalización disponibles al momento de hacer tu pedido.",
+      "category": "productos_especiales",
+      "keywords": ["personalizar", "modificar", "extra", "sin", "más", "menos"],
+      "variations": ["¿Puedo pedir extra shot?", "¿Puedo cambiar ingredientes?"]
+    },
+    {
+      "id": "faq_042",
+      "question": "¿El café es de especialidad o comercial?",
+      "answer": "Para información sobre el origen del café, tostado, tipo de grano (arábica, robusta) o si es café de especialidad, te recomendamos preguntar directamente en la cafetería. El personal puede proporcionarte detalles sobre sus proveedores.",
+      "category": "productos_especiales",
+      "keywords": ["café especialidad", "origen", "grano", "arábica", "tostado"],
+      "variations": ["¿Qué tipo de café usan?", "¿Es café de especialidad?", "¿De dónde es el café?"]
+    },
+    {
+      "id": "faq_043",
+      "question": "¿Los tés son naturales o de bolsita?",
+      "answer": "El menú indica que tenemos 'Tés naturales o de bolsita' a $30 MXN, por lo que ofrecemos ambas opciones. Puedes consultar la variedad específica disponible al momento de tu visita.",
+      "category": "productos_especiales",
+      "keywords": ["té", "natural", "bolsita", "tipos de té", "hierbas"],
+      "variations": ["¿Qué tés tienen?", "¿Tienen té natural?", "Tipos de té disponibles"]
+    },
+    {
+      "id": "faq_044",
+      "question": "¿El café tiene cafeína normal o puedo pedir descafeinado?",
+      "answer": "Para información sobre disponibilidad de café descafeinado o contenido de cafeína en las diferentes bebidas, te recomendamos consultar con el personal. Muchas cafeterías ofrecen opciones descafeinadas.",
+      "category": "productos_especiales",
+      "keywords": ["cafeína", "descafeinado", "decaf", "sin cafeína"],
+      "variations": ["¿Tienen café sin cafeína?", "¿Hay descafeinado?", "¿Puedo pedir decaf?"]
+    },
+    {
+      "id": "faq_045",
+      "question": "¿Qué diferencia hay entre el café frío y el frappé?",
+      "answer": "El café frío o iced coffee ($45) es café regular servido sobre hielo, manteniendo el sabor tradicional del café. El frappé ($55) es una bebida mezclada con hielo, más cremosa y dulce, disponible en sabores como vainilla, moka, oreo y caramelo. El frappé tiene textura de smoothie.",
+      "category": "productos_especiales",
+      "keywords": ["café frío", "frappé", "diferencia", "iced coffee", "comparación"],
+      "variations": ["¿Qué es mejor, café frío o frappé?", "Diferencia entre iced coffee y frappé"]
+    },
+    {
+      "id": "faq_046",
+      "question": "¿Qué diferencia hay entre el latte y el café con leche?",
+      "answer": "El latte ($48) generalmente tiene más leche vaporizada y una capa de espuma, mientras que el café con leche ($40) es una mezcla más simple de café y leche caliente. El latte es más cremoso y el café con leche es más tradicional. El personal puede explicarte mejor las diferencias al ordenar.",
+      "category": "productos_especiales",
+      "keywords": ["latte", "café con leche", "diferencia", "comparación"],
+      "variations": ["¿Qué es mejor, latte o café con leche?", "¿En qué se diferencian?"]
+    },
+    {
+      "id": "faq_047",
+      "question": "¿Qué es un capuchino y en qué se diferencia del latte?",
+      "answer": "El capuchino ($45) tiene proporciones iguales de espresso, leche vaporizada y espuma de leche, resultando en más espuma que el latte. El latte ($48) tiene más leche y menos espuma, siendo más cremoso y suave. Ambos son deliciosos, depende de tu preferencia.",
+      "category": "productos_especiales",
+      "keywords": ["capuchino", "latte", "diferencia", "espuma", "leche"],
+      "variations": ["¿Qué pedir, capuchino o latte?", "¿Qué tiene más espuma?"]
+    },
+    {
+      "id": "faq_048",
+      "question": "¿El espresso viene solo o se puede pedir doble?",
+      "answer": "El espresso ($30) es un café concentrado que típicamente viene en una medida individual (shot). Para consultas sobre opciones de doble espresso o variaciones, te recomendamos preguntar al personal al momento de ordenar.",
+      "category": "productos_especiales",
+      "keywords": ["espresso", "solo", "doble", "shot", "concentrado"],
+      "variations": ["¿Qué es el espresso?", "¿Puedo pedir doble espresso?"]
+    },
+    {
+      "id": "faq_049",
+      "question": "¿Los smoothies llevan leche o son solo fruta con agua?",
+      "answer": "Para conocer la preparación exacta de los smoothies (si llevan leche, yogurt, agua o hielo), te sugerimos preguntar al personal. Ellos pueden informarte sobre los ingredientes y si puedes personalizarlos según tus preferencias.",
+      "category": "productos_especiales",
+      "keywords": ["smoothies", "ingredientes", "leche", "agua", "preparación"],
+      "variations": ["¿Cómo preparan los smoothies?", "¿Qué tienen los licuados?", "Ingredientes del smoothie"]
+    },
+    {
+      "id": "faq_050",
+      "question": "¿El chocolate caliente es con leche o agua?",
+      "answer": "El chocolate caliente ($42) tradicionalmente se prepara con leche para mayor cremosidad. Para confirmar la preparación específica o solicitar modificaciones (como con leche deslactosada o alternativa), te recomendamos consultar al momento de ordenar.",
+      "category": "productos_especiales",
+      "keywords": ["chocolate caliente", "leche", "agua", "preparación", "cremoso"],
+      "variations": ["¿Cómo es el chocolate?", "¿Con qué preparan el chocolate caliente?"]
+    },
+    {
+      "id": "faq_051",
+      "question": "¿El té helado está endulzado?",
+      "answer": "El té helado casero ($35) puede venir con diferente nivel de dulzor. Te recomendamos preguntar al personal y especificar tu preferencia de azúcar al momento de ordenar.",
+      "category": "productos_especiales",
+      "keywords": ["té helado", "endulzado", "azúcar", "dulce"],
+      "variations": ["¿El té frío tiene azúcar?", "¿Qué tan dulce es el té helado?"]
+    },
+    {
+      "id": "faq_052",
+      "question": "¿Qué tamaño de bebidas manejan: chico, mediano, grande?",
+      "answer": "Para información sobre tamaños disponibles de bebidas y si hay diferencia de precio entre chico, mediano o grande, te recomendamos preguntar directamente en la cafetería. Los precios mostrados pueden corresponder a un tamaño estándar.",
+      "category": "productos_especiales",
+      "keywords": ["tamaño", "chico", "mediano", "grande", "onzas", "ml"],
+      "variations": ["¿Qué tamaños tienen?", "¿Hay tamaño grande?", "¿Cuántas onzas son?"]
+    },
+    {
+      "id": "faq_053",
+      "question": "¿Los croissants están rellenos o tengo que pedir específicamente relleno?",
+      "answer": "Tenemos croissants simples ($25) y rellenos ($35). Los rellenos tienen un costo adicional. Te sugerimos preguntar qué rellenos están disponibles el día de tu visita (pueden incluir chocolate, jamón y queso, etc.).",
+      "category": "productos_especiales",
+      "keywords": ["croissant", "relleno", "simple", "tipos", "sabores"],
+      "variations": ["¿De qué están rellenos los croissants?", "¿Qué croissants hay?"]
+    },
+    {
+      "id": "faq_054",
+      "question": "¿Qué tamaño tienen las porciones de pastel?",
+      "answer": "El menú ofrece pastel individual o rebanada ($45). Para información sobre el tamaño específico de las porciones o si tienen pasteles enteros disponibles, te recomendamos consultar en el establecimiento.",
+      "category": "productos_especiales",
+      "keywords": ["pastel", "tamaño", "porción", "rebanada", "individual"],
+      "variations": ["¿Qué tan grande es el pastel?", "¿Venden pastel entero?"]
+    },
+    {
+      "id": "faq_055",
+      "question": "¿Los sándwiches vienen en pan blanco, integral o qué tipo de pan usan?",
+      "answer": "Para conocer el tipo de pan utilizado en los sándwiches (blanco, integral, multigrano) y si puedes elegir o cambiar el tipo de pan, te sugerimos consultar con el personal al momento de ordenar.",
+      "category": "productos_especiales",
+      "keywords": ["sándwich", "pan", "tipo de pan", "integral", "blanco"],
+      "variations": ["¿En qué pan vienen los sándwiches?", "¿Puedo elegir el pan?", "Tipo de pan"]
+    },
+    {
+      "id": "faq_056",
+      "question": "¿El wrap es de harina o de trigo integral?",
+      "answer": "Para información sobre el tipo de tortilla utilizada en los wraps (harina, integral, espinaca, etc.) y opciones disponibles, te recomendamos preguntar al personal de la cafetería.",
+      "category": "productos_especiales",
+      "keywords": ["wrap", "tortilla", "harina", "integral", "tipo"],
+      "variations": ["¿De qué es la tortilla del wrap?", "¿Los wraps son integrales?"]
+    },
+    {
+      "id": "faq_057",
+      "question": "¿La ensalada trae aderezo o lo ponen aparte?",
+      "answer": "Para conocer cómo sirven la ensalada ($45), qué aderezos tienen disponibles (ranch, vinagreta, césar, etc.) y si los sirven aparte o mezclados, te sugerimos preguntar al momento de ordenar tu ensalada.",
+      "category": "productos_especiales",
+      "keywords": ["ensalada", "aderezo", "dressing", "aparte", "mezclado"],
+      "variations": ["¿Qué aderezos tienen?", "¿Viene con aderezo la ensalada?", "Aderezos disponibles"]
+    },
+    {
+      "id": "faq_058",
+      "question": "¿La ensalada fría qué ingredientes tiene?",
+      "answer": "Para conocer los ingredientes específicos de la ensalada fría pequeña ($45), aderezos disponibles y si puedes personalizarla, te recomendamos consultar con el personal al momento de ordenar.",
+      "category": "productos_especiales",
+      "keywords": ["ensalada", "ingredientes", "qué trae", "aderezo"],
+      "variations": ["¿De qué es la ensalada?", "¿Qué tiene la ensalada?", "¿Puedo cambiar ingredientes?"]
+    },
+    {
+      "id": "faq_059",
+      "question": "¿El yogur es natural, griego o de qué tipo?",
+      "answer": "Para información específica sobre el tipo de yogur utilizado (natural, griego, búlgaro, light) en el yogur con granola y fruta ($38), te recomendamos consultar con el personal.",
+      "category": "productos_especiales",
+      "keywords": ["yogur", "tipo", "griego", "natural", "búlgaro"],
+      "variations": ["¿Qué tipo de yogur es?", "¿Es yogur griego?", "¿Tienen yogur natural?"]
+    },
+    {
+      "id": "faq_060",
+      "question": "¿El yogur con granola viene con frutas frescas?",
+      "answer": "Sí, el yogur con granola y fruta ($38) incluye fruta. Para conocer qué frutas están disponibles el día de tu visita (pueden variar según temporada), te sugerimos preguntar al personal.",
+      "category": "productos_especiales",
+      "keywords": ["yogur", "granola", "fruta", "fresca", "qué incluye"],
+      "variations": ["¿Qué trae el yogur?", "¿Qué frutas tiene el yogur?"]
+    },
+    {
+      "id": "faq_061",
+      "question": "¿Los molletes traen pico de gallo o salsa?",
+      "answer": "Los molletes ($40) son bolillo con frijoles y queso gratinado. Para información sobre acompañamientos como pico de gallo, salsa o si vienen con algo adicional, te sugerimos preguntar al momento de ordenar.",
+      "category": "productos_especiales",
+      "keywords": ["molletes", "pico de gallo", "salsa", "acompañamiento"],
+      "variations": ["¿Con qué vienen los molletes?", "¿Los molletes traen salsa?"]
+    },
+    {
+      "id": "faq_062",
+      "question": "¿Puedo pedir medio sándwich o media orden si no tengo mucha hambre?",
+      "answer": "Para consultas sobre porciones más pequeñas, medias órdenes o si pueden ajustar el tamaño de los platillos con descuento proporcional, te sugerimos preguntar directamente en el establecimiento.",
+      "category": "productos_especiales",
+      "keywords": ["media orden", "porción pequeña", "medio", "menos cantidad"],
+      "variations": ["¿Venden medias órdenes?", "¿Puedo pedir menos cantidad?", "Porción pequeña"]
+    },
+    {
+      "id": "faq_063",
+      "question": "¿Tienen promociones o descuentos?",
+      "answer": "Para información sobre promociones vigentes, descuentos especiales, programas de lealtad o tarjetas de cliente frecuente, te recomendamos preguntar directamente en la cafetería o seguir sus redes sociales si las tienen.",
+      "category": "promociones",
+      "keywords": ["promociones", "descuentos", "ofertas", "2x1", "especiales"],
+      "variations": ["¿Hay promociones?", "¿Tienen descuentos?", "¿Hay ofertas?"]
+    },
+    {
+      "id": "faq_064",
+      "question": "¿Tienen programa de puntos o lealtad?",
+      "answer": "Para consultas sobre programas de lealtad, acumulación de puntos o beneficios para clientes frecuentes, te sugerimos preguntar en el establecimiento. Muchas cafeterías ofrecen estos programas.",
+      "category": "promociones",
+      "keywords": ["puntos", "lealtad", "programa", "cliente frecuente", "beneficios"],
+      "variations": ["¿Tienen tarjeta de cliente?", "¿Puedo acumular puntos?"]
+    },
+    {
+      "id": "faq_065",
+      "question": "¿Hacen combos o paquetes?",
+      "answer": "Para información sobre combos, paquetes promocionales o descuentos por compra de múltiples productos, te recomendamos consultar directamente en la cafetería al momento de ordenar.",
+      "category": "promociones",
+      "keywords": ["combos", "paquetes", "conjunto", "descuento por combo"],
+      "variations": ["¿Tienen paquetes?", "¿Hay combos?", "¿Puedo comprar en combo?"]
+    },
+    {
+      "id": "faq_066",
+      "question": "Si compro para varias personas, ¿hacen algún descuento?",
+      "answer": "Para consultas sobre descuentos por volumen, paquetes para grupos o pedidos grandes, te recomendamos hablar directamente con el encargado de la cafetería. Muchos establecimientos ofrecen precios especiales para grupos.",
+      "category": "promociones",
+      "keywords": ["descuento", "grupos", "volumen", "varias personas", "cantidad"],
+      "variations": ["¿Hay descuento por mayoreo?", "¿Descuento para grupos?", "Compra para muchos"]
+    },
+    {
+      "id": "faq_067",
+      "question": "¿Tienen descuento para estudiantes o maestros?",
+      "answer": "Para información sobre descuentos especiales para estudiantes, maestros u otros grupos (personas mayores, etc.), te sugerimos preguntar en el establecimiento y llevar tu identificación correspondiente.",
+      "category": "promociones",
+      "keywords": ["descuento estudiantes", "maestros", "credencial", "identificación"],
+      "variations": ["¿Hay descuento con credencial?", "¿Descuento para estudiantes?", "Beneficios educativos"]
+    },
+    {
+      "id": "faq_068",
+      "question": "¿Tienen promociones en ciertos días de la semana?",
+      "answer": "Para conocer si manejan promociones especiales por día (como lunes de café 2x1, miércoles de postres, etc.), te recomendamos seguir sus redes sociales o preguntar en el establecimiento sobre las promociones vigentes.",
+      "category": "promociones",
+      "keywords": ["promociones semanales", "día específico", "2x1", "ofertas por día"],
+      "variations": ["¿Qué día hay promociones?", "¿Tienen día de descuento?", "Ofertas semanales"]
+    },
+    {
+      "id": "faq_069",
+      "question": "¿Si llevo mi propio vaso reutilizable me hacen descuento?",
+      "answer": "Muchas cafeterías ofrecen descuentos o beneficios por traer tu propio vaso reutilizable (tumbler) para reducir el uso de desechables. Te sugerimos preguntar en el establecimiento sobre esta política ecológica.",
+      "category": "promociones",
+      "keywords": ["vaso reutilizable", "tumbler", "descuento", "ecológico", "propio vaso"],
+      "variations": ["¿Descuento por traer mi vaso?", "¿Aceptan vasos propios?", "Beneficio por tumbler"]
+    },
+    {
+      "id": "faq_070",
+      "question": "¿Venden tarjetas de regalo o gift cards?",
+      "answer": "Para consultas sobre tarjetas de regalo, gift cards o certificados de regalo disponibles para comprar, te recomendamos preguntar en el establecimiento. Son excelentes opciones para regalar.",
+      "category": "promociones",
+      "keywords": ["tarjeta de regalo", "gift card", "certificado", "regalar"],
+      "variations": ["¿Tienen gift cards?", "¿Puedo comprar tarjeta de regalo?", "Certificados disponibles"]
+    },
+    {
+      "id": "faq_071",
+      "question": "¿Dónde está ubicada la cafetería?",
+      "answer": "Para obtener la dirección exacta y ubicación de la cafetería, te recomendamos buscar sus datos de contacto o redes sociales donde usualmente comparten esta información. También puedes llamar para solicitar indicaciones.",
+      "category": "ubicacion_contacto",
+      "keywords": ["ubicación", "dirección", "dónde está", "cómo llegar"],
+      "variations": ["¿Dónde están?", "¿Cuál es su dirección?", "¿Cómo llego?"]
+    },
+    {
+      "id": "faq_072",
+      "question": "¿Tienen estacionamiento?",
+      "answer": "Para información sobre estacionamiento disponible, si es gratuito o de pago, y la capacidad, te sugerimos contactar directamente a la cafetería antes de tu visita.",
+      "category": "ubicacion_contacto",
+      "keywords": ["estacionamiento", "parking", "dónde estacionarse", "valet"],
+      "variations": ["¿Hay estacionamiento?", "¿Dónde puedo estacionarme?", "¿Tienen parking?"]
+    },
+    {
+      "id": "faq_073",
+      "question": "¿Cómo puedo contactarlos por teléfono?",
+      "answer": "Para obtener el número telefónico de la cafetería, te recomendamos buscar sus redes sociales o datos de contacto publicados. Así podrás llamar para hacer consultas o pedidos.",
+      "category": "ubicacion_contacto",
+      "keywords": ["teléfono", "llamar", "contacto", "número"],
+      "variations": ["¿Cuál es su teléfono?", "¿Cómo los llamo?", "Número de contacto"]
+    },
+    {
+      "id": "faq_074",
+      "question": "¿Tienen redes sociales o página web?",
+      "answer": "Para seguir a la cafetería en redes sociales (Facebook, Instagram, etc.) o visitar su página web para más información, menús actualizados y promociones, te sugerimos buscar el nombre del establecimiento en estas plataformas.",
+      "category": "ubicacion_contacto",
+      "keywords": ["redes sociales", "Facebook", "Instagram", "página web", "online"],
+      "variations": ["¿Están en Instagram?", "¿Tienen Facebook?", "¿Tienen página?"]
+    },
+    {
+      "id": "faq_075",
+      "question": "¿Cuántas personas caben en la cafetería?",
+      "answer": "Para información sobre capacidad, número de mesas disponibles y si aceptan grupos grandes, te recomendamos contactar directamente a la cafetería, especialmente si planeas una visita grupal.",
+      "category": "instalaciones",
+      "keywords": ["capacidad", "cuántas personas", "mesas", "espacio", "grupos"],
+      "variations": ["¿Qué tan grande es?", "¿Cuántos caben?", "¿Aceptan grupos?"]
+    },
+    {
+      "id": "faq_076",
+      "question": "¿Tienen área al aire libre o terraza?",
+      "answer": "Para conocer si cuentan con área exterior, terraza, jardín o espacio al aire libre, te sugerimos preguntar directamente en el establecimiento o revisar fotos en sus redes sociales.",
+      "category": "instalaciones",
+      "keywords": ["terraza", "aire libre", "exterior", "jardín", "patio"],
+      "variations": ["¿Hay terraza?", "¿Tienen área exterior?", "¿Puedo sentarme afuera?"]
+    },
+    {
+      "id": "faq_077",
+      "question": "¿Tienen área de juegos para niños?",
+      "answer": "Para consultas sobre facilidades para niños, área de juegos, menú infantil o sillas altas, te recomendamos preguntar directamente en la cafetería.",
+      "category": "instalaciones",
+      "keywords": ["niños", "área de juegos", "infantil", "familia", "kids"],
+      "variations": ["¿Es family-friendly?", "¿Puedo ir con niños?", "¿Tienen juegos?"]
+    },
+    {
+      "id": "faq_078",
+      "question": "¿Es pet-friendly? ¿Puedo llevar a mi mascota?",
+      "answer": "Para saber si permiten mascotas (perros, gatos) en las instalaciones o en alguna área específica, te sugerimos contactar previamente a la cafetería para confirmar su política.",
+      "category": "instalaciones",
+      "keywords": ["mascotas", "perros", "pet-friendly", "animales", "gatos"],
+      "variations": ["¿Puedo llevar a mi perro?", "¿Aceptan mascotas?", "¿Son pet-friendly?"]
+    },
+    {
+      "id": "faq_079",
+      "question": "¿Tienen baños disponibles para clientes?",
+      "answer": "Para información sobre servicios sanitarios, su ubicación y accesibilidad, te recomendamos consultar en el establecimiento al momento de tu visita.",
+      "category": "instalaciones",
+      "keywords": ["baños", "sanitarios", "servicios", "restrooms", "toilets"],
+      "variations": ["¿Hay baños?", "¿Dónde están los baños?", "¿Tienen servicios?"]
+    },
+    {
+      "id": "faq_080",
+      "question": "¿Las instalaciones son accesibles para personas con discapacidad?",
+      "answer": "Para información sobre accesibilidad, rampas, baños adaptados y facilidades para personas con discapacidad o movilidad reducida, te sugerimos contactar previamente a la cafetería.",
+      "category": "instalaciones",
+      "keywords": ["accesibilidad", "discapacidad", "rampas", "silla de ruedas", "adaptado"],
+      "variations": ["¿Hay rampa?", "¿Es accesible?", "¿Pueden entrar sillas de ruedas?"]
+    },
+    {
+      "id": "faq_081",
+      "question": "¿Qué tan grande es cada mesa? ¿Cabemos 6 personas?",
+      "answer": "Para información sobre tamaños de mesa, capacidad por mesa y si pueden acomodar grupos de 4, 6, 8 o más personas, te recomendamos llamar antes de tu visita, especialmente si planeas ir con un grupo grande.",
+      "category": "instalaciones",
+      "keywords": ["tamaño mesa", "capacidad", "personas", "grupo", "espacio"],
+      "variations": ["¿Cuántos caben por mesa?", "¿Hay mesas grandes?", "Mesas para grupos"]
+    },
+    {
+      "id": "faq_082",
+      "question": "¿Tienen mesas altas tipo bar o solo mesas normales?",
+      "answer": "Para conocer el tipo de mobiliario disponible (mesas altas, mesas bajas, sillas tipo bar, sofás, etc.) y poder elegir tu lugar preferido, te sugerimos observar al llegar o preguntar sobre opciones de asiento.",
+      "category": "instalaciones",
+      "keywords": ["mesas altas", "tipo bar", "mobiliario", "sillas", "asientos"],
+      "variations": ["¿Qué tipo de mesas hay?", "¿Hay mesas de bar?", "Tipos de asientos"]
+    },
+    {
+      "id": "faq_083",
+      "question": "¿Hay lugares junto a ventanas o con buena iluminación natural?",
+      "answer": "Para información sobre asientos junto a ventanas, áreas con luz natural o lugares preferidos, te sugerimos llegar temprano para tener más opciones de selección, especialmente en horarios populares.",
+      "category": "instalaciones",
+      "keywords": ["ventanas", "luz natural", "iluminación", "asientos", "vista"],
+      "variations": ["¿Hay mesas con ventana?", "¿Entra luz natural?", "Lugares con vista"]
+    },
+    {
+      "id": "faq_084",
+      "question": "¿Cuánto tiempo tarda en prepararse un pedido promedio?",
+      "answer": "El tiempo de preparación varía según el pedido. Las bebidas simples tardan 3-5 minutos, bebidas especiales 5-8 minutos, y alimentos como sándwiches o wraps entre 8-12 minutos. En horario pico puede tardar un poco más. Te sugerimos preguntar el tiempo estimado al ordenar.",
+      "category": "servicio",
+      "keywords": ["tiempo", "preparación", "espera", "cuánto tarda", "rápido"],
+      "variations": ["¿Cuánto tardo en recibir mi orden?", "¿Qué tan rápido preparan?", "Tiempo de espera"]
+    },
+    {
+      "id": "faq_085",
+      "question": "¿Qué debo hacer si llego y hay mucha fila?",
+      "answer": "Durante horarios pico (8-10 am y 6-8 pm) puede haber más clientes. Si hay fila, te recomendamos ir preparando tu orden. También puedes considerar visitar en horarios de menor afluencia (7-8 am o después de 9 pm) para un servicio más rápido.",
+      "category": "servicio",
+      "keywords": ["fila", "espera", "mucha gente", "horario pico", "lleno"],
+      "variations": ["¿Qué tan lleno está?", "¿Hay mucha fila?", "¿Cuánto espero en fila?"]
+    },
+    {
+      "id": "faq_086",
+      "question": "¿El servicio es en barra o tienen meseros?",
+      "answer": "Para información sobre el tipo de servicio (autoservicio en barra, servicio de meseros, o mixto), te sugerimos observar al llegar o preguntar al personal. Esto puede variar según el horario y ocupación.",
+      "category": "servicio",
+      "keywords": ["servicio", "barra", "meseros", "atención", "autoservicio"],
+      "variations": ["¿Cómo es el servicio?", "¿Hay meseros?", "¿Ordeno en barra?"]
+    },
+    {
+      "id": "faq_087",
+      "question": "¿Qué pasa si mi bebida no me gustó o salió mal?",
+      "answer": "Si tu bebida no cumplió tus expectativas o tiene algún problema, informa inmediatamente al personal. La mayoría de cafeterías están dispuestas a preparar nuevamente tu bebida sin costo adicional para asegurar tu satisfacción.",
+      "category": "servicio",
+      "keywords": ["bebida mal", "no me gustó", "rehacer", "problema", "queja"],
+      "variations": ["No me gustó mi café", "Mi bebida sabe raro", "¿Pueden cambiar mi bebida?"]
+    },
+    {
+      "id": "faq_088",
+      "question": "¿Puedo probar o pedir una muestra antes de comprar?",
+      "answer": "Para consultas sobre muestras, pruebas de bebidas nuevas o productos antes de comprar, te sugerimos preguntar amablemente al personal. Algunos establecimientos ofrecen pequeñas degustaciones.",
+      "category": "servicio",
+      "keywords": ["probar", "muestra", "degustación", "sample", "antes de comprar"],
+      "variations": ["¿Puedo probar antes?", "¿Dan muestras?", "¿Puedo probar el café?"]
+    },
+    {
+      "id": "faq_089",
+      "question": "¿Qué hago si tengo una queja o sugerencia?",
+      "answer": "Para quejas, sugerencias o comentarios sobre el servicio o productos, te recomendamos hablar directamente con el encargado o gerente del establecimiento, o buscar sus canales de contacto oficiales (email, redes sociales).",
+      "category": "servicio",
+      "keywords": ["queja", "sugerencia", "comentario", "problema", "reclamo"],
+      "variations": ["¿A quién le reporto un problema?", "¿Dónde dejo una sugerencia?"]
+    },
+    {
+      "id": "faq_090",
+      "question": "¿Qué hago si mi orden está incorrecta?",
+      "answer": "Si tu orden tiene algún error, te recomendamos notificarlo inmediatamente al personal. La mayoría de establecimientos están dispuestos a corregir el error sin costo adicional. Es importante revisar tu pedido antes de retirarte.",
+      "category": "servicio",
+      "keywords": ["orden incorrecta", "error", "equivocado", "mal pedido"],
+      "variations": ["Me dieron otra cosa", "Mi pedido está mal", "No es lo que ordené"]
+    },
+    {
+      "id": "faq_091",
+      "question": "¿Tienen sugerencias del día o especiales de temporada?",
+      "answer": "Para conocer las bebidas o alimentos especiales del día, recomendaciones del chef o productos de temporada, te sugerimos preguntar al personal al llegar. Pueden tener creaciones especiales no incluidas en el menú regular.",
+      "category": "servicio",
+      "keywords": ["especiales", "temporada", "del día", "recomendación", "nuevo"],
+      "variations": ["¿Qué es lo nuevo?", "¿Tienen especiales?", "Bebidas de temporada"]
+    },
+    {
+      "id": "faq_092",
+      "question": "¿Tienen información de alérgenos en sus productos?",
+      "answer": "Para consultas sobre alérgenos (nueces, lácteos, gluten, soya, etc.) presentes en los productos, te recomendamos informar al personal sobre tus alergias al momento de ordenar. Ellos pueden orientarte sobre opciones seguras.",
+      "category": "salud_nutricion",
+      "keywords": ["alérgenos", "alergias", "nueces", "lácteos", "información"],
+      "variations": ["¿Tienen lista de alérgenos?", "Tengo alergia, ¿qué puedo comer?"]
+    },
+    {
+      "id": "faq_093",
+      "question": "Si tengo una alergia severa, ¿qué tan seguros son sus procesos?",
+      "answer": "Si tienes alergias severas o anafilaxia, es crítico que informes al personal antes de ordenar. Ellos pueden indicarte sobre contaminación cruzada, procesos de preparación y productos seguros. Para alergias graves, siempre consulta con el encargado.",
+      "category": "salud_nutricion",
+      "keywords": ["alergia severa", "anafilaxia", "contaminación cruzada", "seguridad", "crítico"],
+      "variations": ["Tengo alergia grave", "¿Qué tan seguro es?", "Alergia peligrosa"]
+    },
+    {
+      "id": "faq_094",
+      "question": "¿Tienen información nutricional de los productos (calorías, proteínas, etc.)?",
+      "answer": "Para obtener información nutricional detallada (calorías, proteínas, carbohidratos, grasas, azúcares) de cada producto, te recomendamos solicitarla directamente al personal o preguntar si tienen tabla nutricional disponible.",
+      "category": "salud_nutricion",
+      "keywords": ["información nutricional", "calorías", "proteínas", "macros", "valores"],
+      "variations": ["¿Cuántas calorías tiene?", "¿Tienen tabla nutricional?", "Información calórica"]
+    },
+    {
+      "id": "faq_095",
+      "question": "¿Los productos son kosher o halal?",
+      "answer": "Para información sobre certificaciones kosher, halal o cumplimiento de requisitos alimenticios religiosos específicos, te recomendamos consultar directamente con el personal o la administración del establecimiento.",
+      "category": "salud_nutricion",
+      "keywords": ["kosher", "halal", "religioso", "certificación", "alimenticio"],
+      "variations": ["¿Es comida kosher?", "¿Tienen certificación halal?", "Requisitos religiosos"]
+    },
+    {
+      "id": "faq_096",
+      "question": "¿Usan ingredientes orgánicos o productos locales?",
+      "answer": "Para información sobre uso de ingredientes orgánicos, productos locales, café de comercio justo o proveedores sostenibles, te sugerimos preguntar al personal. Ellos pueden compartir detalles sobre su filosofía de abastecimiento.",
+      "category": "salud_nutricion",
+      "keywords": ["orgánico", "local", "sostenible", "comercio justo", "proveedores"],
+      "variations": ["¿Es café orgánico?", "¿Usan productos locales?", "¿Son ingredientes orgánicos?"]
+    },
+    {
+      "id": "faq_097",
+      "question": "¿La comida es preparada en el lugar o viene pre-hecha?",
+      "answer": "Para información sobre si los alimentos son preparados frescos en el momento, horneados in-house o vienen de proveedores, te sugerimos preguntar al personal. El menú menciona productos 'caseros' lo que sugiere preparación propia.",
+      "category": "salud_nutricion",
+      "keywords": ["preparación", "fresco", "casero", "in-house", "pre-hecho"],
+      "variations": ["¿Es comida fresca?", "¿Preparan todo ahí?", "¿Es casero?"]
+    },
+    {
+      "id": "faq_098",
+      "question": "¿Qué medidas de higiene y sanidad tienen?",
+      "answer": "Para información sobre protocolos de higiene, sanidad, manejo de alimentos y certificaciones sanitarias, te recomendamos consultar directamente en el establecimiento. Las cafeterías generalmente siguen normas oficiales de salud.",
+      "category": "salud_nutricion",
+      "keywords": ["higiene", "sanidad", "limpieza", "protocolos", "salud"],
+      "variations": ["¿Qué tan limpio es?", "¿Siguen normas de salud?"]
+    },
+    {
+      "id": "faq_099",
+      "question": "¿Puedo calentar mi comida si traigo algo de casa?",
+      "answer": "Para consultas sobre políticas de alimentos externos, uso de microondas o si permiten calentar comida traída de casa, te recomendamos preguntar directamente en la cafetería.",
+      "category": "politicas",
+      "keywords": ["calentar", "comida externa", "microondas", "traer comida"],
+      "variations": ["¿Puedo traer mi comida?", "¿Tienen microondas?", "¿Dejan calentar?"]
+    },
+    {
+      "id": "faq_100",
+      "question": "¿Puedo consumir bebidas de afuera?",
+      "answer": "Para conocer la política sobre consumo de bebidas o alimentos externos en el establecimiento, te sugerimos consultar directamente con el personal de la cafetería.",
+      "category": "politicas",
+      "keywords": ["bebidas externas", "política", "consumo", "traer bebidas"],
+      "variations": ["¿Puedo traer mi bebida?", "¿Dejan entrar con bebidas de afuera?"]
+    },
+    {
+      "id": "faq_101",
+      "question": "¿Hay tiempo límite de estancia?",
+      "answer": "Para información sobre tiempo máximo de permanencia en las mesas, especialmente si planeas estudiar o trabajar por varias horas, te recomendamos consultar con el personal.",
+      "category": "politicas",
+      "keywords": ["tiempo límite", "permanencia", "cuánto tiempo", "estancia"],
+      "variations": ["¿Cuánto tiempo puedo quedarme?", "¿Hay límite de tiempo?"]
+    },
+    {
+      "id": "faq_102",
+      "question": "¿Requieren consumo mínimo?",
+      "answer": "Para conocer si existe un consumo mínimo requerido por persona o por mesa, especialmente si planeas quedarte por tiempo prolongado, te sugerimos preguntar en el establecimiento.",
+      "category": "politicas",
+      "keywords": ["consumo mínimo", "mínimo", "requerido", "obligatorio"],
+      "variations": ["¿Hay consumo mínimo?", "¿Cuánto mínimo hay que consumir?"]
+    },
+    {
+      "id": "faq_103",
+      "question": "¿Puedo tomar fotos dentro de la cafetería?",
+      "answer": "Para consultas sobre políticas de fotografía, grabación de video o uso con fines comerciales, te recomendamos preguntar al personal. Generalmente las fotos personales están permitidas.",
+      "category": "politicas",
+      "keywords": ["fotos", "fotografía", "video", "grabar", "permitido"],
+      "variations": ["¿Puedo tomar fotos?", "¿Dejan grabar?", "¿Se puede fotografiar?"]
+    },
+    {
+      "id": "faq_104",
+      "question": "¿Está permitido fumar en alguna área?",
+      "answer": "De acuerdo con las leyes en México, fumar en espacios cerrados está prohibido. Para información sobre áreas designadas para fumadores (si existen) o políticas específicas del establecimiento, te recomendamos consultar al personal.",
+      "category": "politicas",
+      "keywords": ["fumar", "cigarro", "tabaco", "área fumadores", "prohibido"],
+      "variations": ["¿Puedo fumar?", "¿Hay área de fumadores?", "¿Está prohibido fumar?"]
+    },
+    {
+      "id": "faq_105",
+      "question": "¿Puedo hacer videollamadas o hablar por teléfono en voz alta?",
+      "answer": "Para mantener un ambiente agradable para todos, te sugerimos ser considerado con otros clientes. Para consultas sobre políticas de ruido, llamadas telefónicas o videollamadas, observa el ambiente o pregunta al personal sobre las normas del lugar.",
+      "category": "politicas",
+      "keywords": ["videollamada", "teléfono", "ruido", "voz alta", "ambiente"],
+      "variations": ["¿Puedo hacer llamadas?", "¿Hay reglas de ruido?", "Videollamadas permitidas"]
+    },
+    {
+      "id": "faq_106",
+      "question": "¿Los niños pueden correr o jugar dentro de la cafetería?",
+      "answer": "Para la seguridad de todos, te recomendamos supervisar a los niños y mantenerlos en tu área. Para políticas específicas sobre comportamiento infantil y normas del establecimiento, puedes consultar con el personal.",
+      "category": "politicas",
+      "keywords": ["niños", "correr", "jugar", "supervisión", "comportamiento"],
+      "variations": ["¿Los niños pueden jugar?", "Reglas para niños", "¿Hay que cuidar a los niños?"]
+    },
+    {
+      "id": "faq_107",
+      "question": "¿Puedo mover mesas o juntar sillas para grupos grandes?",
+      "answer": "Para acomodar grupos grandes y mover mobiliario, te recomendamos solicitar ayuda al personal. Ellos pueden ayudarte a organizar el espacio de manera segura y adecuada, especialmente si hiciste reservación previa.",
+      "category": "politicas",
+      "keywords": ["mover mesas", "juntar", "grupos grandes", "mobiliario", "reorganizar"],
+      "variations": ["¿Puedo mover las mesas?", "¿Ayudan a juntar mesas?", "Organizar espacio"]
+    },
+    {
+      "id": "faq_108",
+      "question": "¿Organizan eventos privados o rentan el espacio?",
+      "answer": "Para consultas sobre renta del espacio para eventos privados, cumpleaños, reuniones corporativas o celebraciones especiales, te sugerimos contactar directamente a la administración de la cafetería.",
+      "category": "eventos",
+      "keywords": ["eventos", "privados", "rentar", "cumpleaños", "corporativo"],
+      "variations": ["¿Puedo hacer un evento ahí?", "¿Rentan el lugar?", "¿Hacen fiestas?"]
+    },
+    {
+      "id": "faq_109",
+      "question": "¿Tienen servicio de catering?",
+      "answer": "Para información sobre servicio de catering, pedidos grandes para eventos externos o entrega de alimentos para reuniones, te recomendamos contactar directamente con la cafetería.",
+      "category": "eventos",
+      "keywords": ["catering", "servicio", "eventos", "pedidos grandes"],
+      "variations": ["¿Hacen catering?", "¿Pueden llevar comida a un evento?"]
+    },
+    {
+      "id": "faq_110",
+      "question": "¿Tienen menú especial para eventos?",
+      "answer": "Para consultas sobre menús especiales, paquetes para grupos, descuentos por volumen o servicios personalizados para eventos, te sugerimos contactar con anticipación.",
+      "category": "eventos",
+      "keywords": ["menú especial", "eventos", "paquetes", "grupos"],
+      "variations": ["¿Hay paquetes para grupos?", "¿Tienen menú de eventos?"]
+    },
+    {
+      "id": "faq_111",
+      "question": "¿Tienen música en vivo o eventos especiales?",
+      "answer": "Los horarios mencionan que pueden ajustarse por eventos especiales. Para información sobre música en vivo, noches temáticas, presentaciones o eventos culturales, te recomendamos seguir sus redes sociales o preguntar en el establecimiento.",
+      "category": "eventos",
+      "keywords": ["música en vivo", "eventos especiales", "presentaciones", "cultura"],
+      "variations": ["¿Hacen eventos?", "¿Hay música?", "¿Tienen shows?"]
+    },
+    {
+      "id": "faq_112",
+      "question": "¿Tienen eventos de networking o reuniones comunitarias?",
+      "answer": "Para información sobre eventos regulares, reuniones de networking, clubs de lectura, noches de juegos o actividades comunitarias, te recomendamos seguir sus redes sociales o preguntar en el establecimiento sobre el calendario de eventos.",
+      "category": "eventos",
+      "keywords": ["eventos", "networking", "comunidad", "reuniones", "actividades"],
+      "variations": ["¿Hacen eventos?", "¿Hay reuniones?", "Actividades comunitarias"]
+    },
+    {
+      "id": "faq_113",
+      "question": "¿Puedo exponer mi arte o vender productos artesanales aquí?",
+      "answer": "Para consultas sobre exposición de arte, venta de productos artesanales, colaboraciones con artistas locales o uso del espacio para exhibiciones, te sugerimos contactar con la administración del establecimiento.",
+      "category": "eventos",
+      "keywords": ["arte", "exponer", "artesanías", "vender", "exhibición"],
+      "variations": ["¿Puedo poner mi arte?", "¿Aceptan artesanos?", "Exhibir productos"]
+    },
+    {
+      "id": "faq_114",
+      "question": "¿Dan clases de barista o talleres de café?",
+      "answer": "Para información sobre talleres de preparación de café, clases de barista, catas de café o eventos educativos relacionados con café, te recomendamos preguntar directamente en la cafetería o seguir sus anuncios.",
+      "category": "eventos",
+      "keywords": ["clases", "barista", "talleres", "cata", "aprender"],
+      "variations": ["¿Enseñan a hacer café?", "¿Hay talleres?", "Clases de café"]
+    },
+    {
+      "id": "faq_115",
+      "question": "¿Qué hago si olvidé algo en la cafetería?",
+      "answer": "Si olvidaste algún objeto personal, contacta a la cafetería lo antes posible. La mayoría de establecimientos guardan objetos perdidos por un tiempo. Describe el artículo y menciona cuándo estuviste ahí para ayudar en la búsqueda.",
+      "category": "objetos_perdidos",
+      "keywords": ["olvidé", "perdido", "dejé", "objeto", "encontrar"],
+      "variations": ["Dejé mi laptop", "Perdí mi celular ahí", "¿Guardan objetos perdidos?"]
+    },
+    {
+      "id": "faq_116",
+      "question": "¿Encontré algo que no es mío, con quién lo dejo?",
+      "answer": "Si encuentras un objeto que no es tuyo, entrégalo inmediatamente al personal o encargado de la cafetería. Ellos lo guardarán de manera segura y podrán contactar al dueño si es posible.",
+      "category": "objetos_perdidos",
+      "keywords": ["encontré", "no es mío", "entregar", "devolver", "hallazgo"],
+      "variations": ["Encontré un celular", "¿Dónde dejo lo que encontré?", "Hay algo abandonado"]
+    },
+    {
+      "id": "faq_117",
+      "question": "¿El ambiente es ruidoso o más bien tranquilo?",
+      "answer": "El ambiente puede variar según el horario. Los horarios pico (8-10 am, 6-8 pm) suelen ser más animados con más clientes. Los horarios tranquilos (7-8 am, después de 9 pm) son ideales si buscas un espacio más silencioso para trabajar o leer.",
+      "category": "ambiente",
+      "keywords": ["ambiente", "ruidoso", "tranquilo", "silencioso", "música"],
+      "variations": ["¿Qué tan ruidoso es?", "¿Es tranquilo?", "Ambiente del lugar"]
+    },
+    {
+      "id": "faq_118",
+      "question": "¿Tienen música ambiental? ¿Qué tipo de música ponen?",
+      "answer": "Para información sobre el tipo de música ambiental (jazz, pop, clásica, etc.), volumen o si aceptan sugerencias musicales, te recomendamos observar al visitar o preguntar al personal sobre la ambientación musical.",
+      "category": "ambiente",
+      "keywords": ["música", "ambiental", "tipo", "volumen", "playlist"],
+      "variations": ["¿Qué música ponen?", "¿Hay música?", "Tipo de música ambiental"]
+    },
+    {
+      "id": "faq_119",
+      "question": "¿El aire acondicionado está muy frío o necesito llevar suéter?",
+      "answer": "La temperatura puede variar según la temporada y preferencias. Si eres sensible al frío, te sugerimos llevar un suéter ligero, especialmente en verano cuando el aire acondicionado puede estar más fuerte. Puedes pedir al personal ajustar la temperatura si es necesario.",
+      "category": "ambiente",
+      "keywords": ["temperatura", "aire acondicionado", "frío", "clima", "suéter"],
+      "variations": ["¿Hace frío adentro?", "¿Está muy frío el clima?", "Temperatura del lugar"]
+    },
+    {
+      "id": "faq_120",
+      "question": "¿Es un buen lugar para una primera cita o reunión romántica?",
+      "answer": "La cafetería con su ambiente laboral/escolar puede ser informal y animada en ciertos horarios. Para una cita más tranquila, te recomendamos visitar en horarios de menor afluencia. Consulta con el personal sobre el mejor horario para una reunión más íntima.",
+      "category": "ambiente",
+      "keywords": ["cita", "romántico", "primera cita", "reunión", "ambiente"],
+      "variations": ["¿Es romántico?", "¿Bueno para citas?", "Ambiente para parejas"]
+    },
+    {
+      "id": "faq_121",
+      "question": "¿Tienen bolsa de trabajo o están contratando?",
+      "answer": "Para consultas sobre vacantes laborales, requisitos, envío de CV o proceso de contratación, te recomendamos preguntar directamente en el establecimiento o buscar información en sus redes sociales oficiales.",
+      "category": "empleo",
+      "keywords": ["trabajo", "vacantes", "empleo", "contratan", "bolsa trabajo"],
+      "variations": ["¿Están contratando?", "¿Cómo puedo trabajar ahí?", "¿Hay vacantes?"]
+    },
+    {
+      "id": "faq_122",
+      "question": "¿Puedo hacer prácticas profesionales o servicio social aquí?",
+      "answer": "Para consultas sobre convenios con universidades, prácticas profesionales, servicio social o programas de capacitación, te sugerimos contactar con la administración del establecimiento.",
+      "category": "empleo",
+      "keywords": ["prácticas", "servicio social", "estudiantes", "convenios"],
+      "variations": ["¿Aceptan practicantes?", "¿Puedo hacer servicio social?"]
+    },
+    {
+      "id": "faq_123",
+      "question": "¿Cuál es el producto más vendido?",
+      "answer": "Para conocer los productos más populares, favoritos de los clientes o recomendaciones del chef, te sugerimos preguntar al personal. Ellos pueden orientarte sobre las especialidades de la casa.",
+      "category": "recomendaciones",
+      "keywords": ["más vendido", "popular", "favorito", "recomendación"],
+      "variations": ["¿Qué me recomiendas?", "¿Qué es lo más rico?", "¿Cuál es la especialidad?"]
+    },
+    {
+      "id": "faq_124",
+      "question": "¿Qué me recomiendas para desayunar?",
+      "answer": "Para el desayuno, opciones populares incluyen: café americano o capuchino con un croissant, molletes, o yogur con granola y fruta. El personal puede darte recomendaciones basadas en tus preferencias y el horario matutino (7:00-14:00).",
+      "category": "recomendaciones",
+      "keywords": ["desayuno", "mañana", "recomendar", "matutino"],
+      "variations": ["¿Qué desayunan aquí?", "Opciones para desayuno", "¿Qué es bueno en la mañana?"]
+    },
+    {
+      "id": "faq_125",
+      "question": "¿Qué puedo ordenar para una merienda rápida?",
+      "answer": "Para una merienda rápida y económica, te recomendamos: galletas caseras ($20), pan dulce ($22), un brownie ($30) o un panqué ($28) acompañados de café o té. Son perfectos para un break rápido.",
+      "category": "recomendaciones",
+      "keywords": ["merienda", "rápido", "snack", "break", "económico"],
+      "variations": ["¿Qué compro para picar?", "Algo rápido y barato", "Snack recomendado"]
+    },
+    {
+      "id": "faq_126",
+      "question": "¿Cuál es la mejor opción para cenar ligero?",
+      "answer": "Para una cena ligera en el turno vespertino (18:00-22:30), opciones recomendadas son: sándwich ($45), wrap ($50), ensalada fría ($45) o yogur con granola ($38), acompañados de una bebida fría o caliente de tu preferencia.",
+      "category": "recomendaciones",
+      "keywords": ["cena", "ligero", "noche", "vespertino", "saludable"],
+      "variations": ["¿Qué es bueno para la noche?", "Cena ligera", "¿Qué cenar?"]
+    },
+    {
+      "id": "faq_127",
+      "question": "¿Tienen opciones económicas para estudiantes?",
+      "answer": "Las opciones más económicas son: tés o espresso ($30), galletas ($20), pan dulce ($22), panqué ($28) y brownie ($30). Combinar té con galletas o pan dulce puede ser una merienda económica y deliciosa alrededor de $50 MXN.",
+      "category": "recomendaciones",
+      "keywords": ["económico", "estudiantes", "barato", "presupuesto", "accesible"],
+      "variations": ["¿Qué es barato?", "Opciones para estudiantes", "Algo económico"]
+    },
+    {
+      "id": "faq_128",
+      "question": "¿Qué bebida fría me recomiendas para el calor?",
+      "answer": "Para días calurosos, las opciones más refrescantes son: frappé en cualquier sabor ($55), smoothie de fruta natural ($50), té helado casero ($35) o café frío ($45). Todos son perfectos para refrescarte.",
+      "category": "recomendaciones",
+      "keywords": ["bebida fría", "calor", "refrescante", "verano", "helado"],
+      "variations": ["¿Qué tomar cuando hace calor?", "Algo frío", "Bebida para el calor"]
+    },
+    {
+      "id": "faq_129",
+      "question": "¿Qué combinación me recomiendas de café y postre?",
+      "answer": "Combinaciones populares incluyen: Café americano con croissant, Capuchino con brownie, Latte con pastel, o Espresso con galletas. El personal puede sugerirte maridajes según tus gustos personales.",
+      "category": "recomendaciones",
+      "keywords": ["combinación", "café y postre", "maridaje", "qué va bien"],
+      "variations": ["¿Qué postre va bien con café?", "¿Qué pedir juntos?", "Combo recomendado"]
+    },
+    {
+      "id": "faq_130",
+      "question": "Si no tomo café, ¿qué otras bebidas calientes me recomiendas?",
+      "answer": "Si no tomas café, tenemos excelentes opciones: Chocolate caliente ($42) cremoso y delicioso, o Tés naturales o de bolsita ($30) en variedad de sabores. Ambas son perfectas alternativas sin cafeína.",
+      "category": "recomendaciones",
+      "keywords": ["no tomo café", "alternativas", "sin café", "otras opciones"],
+      "variations": ["No me gusta el café", "¿Qué tomar sin cafeína?", "Bebidas sin café"]
+    }
+  ],
+  "implementation_guide": {
+    "pinecone_setup": {
+      "index_configuration": {
+        "dimension": 1536,
+        "metric": "cosine",
+        "pod_type": "p1.x1"
+      },
+      "embedding_model": "text-embedding-ada-002 or multilingual-e5-large",
+      "namespace_strategy": "Use 'cafeteria-faq' namespace"
+    },
+    "embedding_strategy": {
+      "primary_approach": "Combine question + answer for rich semantic embeddings",
+      "text_format": "{question} {answer}",
+      "variations_handling": "Create separate vectors for each variation with same answer",
+      "total_vectors": "~520 (130 main + ~390 variations)"
+    },
+    "metadata_structure": {
+      "required_fields": ["id", "question", "answer", "category", "keywords"],
+      "optional_fields": ["variations", "parent_id", "is_variation"],
+      "filterable_fields": ["category"],
+      "searchable_text": "Concatenated question + answer"
+    },
+    "query_optimization": {
+      "retrieval_strategy": "Hybrid search (semantic + keyword)",
+      "top_k": 3,
+      "confidence_threshold": 0.7,
+      "reranking": "Use category and keywords for post-filtering",
+      "response_format": "Return answer field from top match"
+    },
+    "data_quality_metrics": {
+      "total_entries": 130,
+      "categories": 20,
+      "avg_variations_per_question": 3,
+      "language": "Mexican Spanish (es-MX)",
+      "coverage": "Complete restaurant FAQ including menu, hours, services, policies, events, health, recommendations"
+    }
+  }
+}

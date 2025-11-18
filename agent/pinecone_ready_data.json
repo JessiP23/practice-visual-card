@@ -1,0 +1,1061 @@
+{
+  "namespace": "casa_guadalajara_restaurant",
+  "vectors": [
+    {
+      "id": "faq_001",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "reservations",
+        "question": "Do you take reservations?",
+        "answer": "Yes, we accept reservations for parties of all sizes. You can book by phone, through our website, or walk in. We recommend reservations for parties of 6 or more, especially on weekends.",
+        "text": "Do you take reservations? Yes, we accept reservations for parties of all sizes. You can book by phone, through our website, or walk in. We recommend reservations for parties of 6 or more, especially on weekends.",
+        "keywords": ["reservations", "booking", "table", "party size", "phone", "website", "walk-in"]
+      }
+    },
+    {
+      "id": "faq_002",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "hours",
+        "question": "What are your hours?",
+        "answer": "Monday-Thursday: 11am-10pm, Friday: 11am-11pm, Saturday: 10am-11pm, Sunday: 10am-9pm. We offer brunch on weekends from 10am-2pm and happy hour Monday-Friday from 3pm-6pm.",
+        "text": "What are your hours? Monday-Thursday: 11am-10pm, Friday: 11am-11pm, Saturday: 10am-11pm, Sunday: 10am-9pm. We offer brunch on weekends from 10am-2pm and happy hour Monday-Friday from 3pm-6pm.",
+        "keywords": ["hours", "open", "close", "schedule", "brunch", "happy hour", "operating hours"]
+      }
+    },
+    {
+      "id": "faq_003",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "dietary",
+        "question": "Do you offer gluten-free options?",
+        "answer": "Yes, we have many gluten-free options including corn tortilla tacos, grilled meats, rice, beans, and several entrees. Please inform your server of any dietary restrictions and we'll be happy to accommodate you.",
+        "text": "Do you offer gluten-free options? Yes, we have many gluten-free options including corn tortilla tacos, grilled meats, rice, beans, and several entrees. Please inform your server of any dietary restrictions and we'll be happy to accommodate you.",
+        "keywords": ["gluten-free", "dietary restrictions", "allergies", "corn tortillas", "celiac"]
+      }
+    },
+    {
+      "id": "faq_004",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "parking",
+        "question": "Is there parking available?",
+        "answer": "Yes, street parking is available and free after 6pm. There is also a paid parking lot adjacent to the restaurant.",
+        "text": "Is there parking available? Yes, street parking is available and free after 6pm. There is also a paid parking lot adjacent to the restaurant.",
+        "keywords": ["parking", "lot", "street parking", "free parking", "where to park"]
+      }
+    },
+    {
+      "id": "faq_005",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "dietary",
+        "question": "Do you have vegetarian/vegan options?",
+        "answer": "Yes, we have several vegetarian and vegan options including vegetarian tacos, grilled vegetable dishes, guacamole, beans, rice, and more. Please ask your server for recommendations.",
+        "text": "Do you have vegetarian/vegan options? Yes, we have several vegetarian and vegan options including vegetarian tacos, grilled vegetable dishes, guacamole, beans, rice, and more. Please ask your server for recommendations.",
+        "keywords": ["vegetarian", "vegan", "plant-based", "meatless", "dietary options"]
+      }
+    },
+    {
+      "id": "faq_006",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "service",
+        "question": "Do you offer delivery?",
+        "answer": "Yes, we partner with Uber Eats, DoorDash, and Grubhub for delivery. We also offer takeout with curbside pickup if you order by phone or through our website.",
+        "text": "Do you offer delivery? Yes, we partner with Uber Eats, DoorDash, and Grubhub for delivery. We also offer takeout with curbside pickup if you order by phone or through our website.",
+        "keywords": ["delivery", "takeout", "uber eats", "doordash", "grubhub", "curbside pickup", "to-go"]
+      }
+    },
+    {
+      "id": "faq_007",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "events",
+        "question": "Can you accommodate large parties?",
+        "answer": "Yes, we can accommodate parties up to 120 guests with a full restaurant buyout, or up to 40 guests in our private dining room. Please contact us at least 2-3 weeks in advance for large parties.",
+        "text": "Can you accommodate large parties? Yes, we can accommodate parties up to 120 guests with a full restaurant buyout, or up to 40 guests in our private dining room. Please contact us at least 2-3 weeks in advance for large parties.",
+        "keywords": ["large parties", "private events", "groups", "private room", "buyout", "capacity"]
+      }
+    },
+    {
+      "id": "faq_008",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "menu",
+        "question": "Do you have a kids menu?",
+        "answer": "Yes, we have a kids menu for children 12 and under with quesadillas, tacos, chicken tenders, and nachos. All kids meals include rice, beans or fries, and a drink.",
+        "text": "Do you have a kids menu? Yes, we have a kids menu for children 12 and under with quesadillas, tacos, chicken tenders, and nachos. All kids meals include rice, beans or fries, and a drink.",
+        "keywords": ["kids menu", "children", "kids meals", "family friendly"]
+      }
+    },
+    {
+      "id": "faq_009",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "accessibility",
+        "question": "Is the restaurant wheelchair accessible?",
+        "answer": "Yes, we are fully wheelchair accessible with accessible parking, entrances, restrooms, and seating.",
+        "text": "Is the restaurant wheelchair accessible? Yes, we are fully wheelchair accessible with accessible parking, entrances, restrooms, and seating.",
+        "keywords": ["wheelchair accessible", "accessibility", "ADA", "disabled access"]
+      }
+    },
+    {
+      "id": "faq_010",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "pets",
+        "question": "Do you allow dogs?",
+        "answer": "Yes, well-behaved dogs are welcome on our outdoor patio. Service animals are welcome throughout the restaurant.",
+        "text": "Do you allow dogs? Yes, well-behaved dogs are welcome on our outdoor patio. Service animals are welcome throughout the restaurant.",
+        "keywords": ["dogs", "pets", "pet-friendly", "patio", "service animals"]
+      }
+    },
+    {
+      "id": "faq_011",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "celebrations",
+        "question": "Can I bring my own cake for a birthday?",
+        "answer": "Yes, you're welcome to bring your own cake for celebrations. There is no cake cutting fee. We also provide a complimentary dessert for the birthday person.",
+        "text": "Can I bring my own cake for a birthday? Yes, you're welcome to bring your own cake for celebrations. There is no cake cutting fee. We also provide a complimentary dessert for the birthday person.",
+        "keywords": ["birthday", "cake", "celebrations", "party", "complimentary dessert"]
+      }
+    },
+    {
+      "id": "faq_012",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "catering",
+        "question": "Do you do catering?",
+        "answer": "Yes, we offer catering for events of 10-200 people. We have several package options including taco bars, fajita platters, and enchilada platters. Please contact us at least 48 hours in advance.",
+        "text": "Do you do catering? Yes, we offer catering for events of 10-200 people. We have several package options including taco bars, fajita platters, and enchilada platters. Please contact us at least 48 hours in advance.",
+        "keywords": ["catering", "events", "taco bar", "fajitas", "party catering"]
+      }
+    },
+    {
+      "id": "faq_013",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "payment",
+        "question": "What payment methods do you accept?",
+        "answer": "We accept cash, all major credit cards (Visa, Mastercard, American Express, Discover), Apple Pay, and Google Pay. We can split checks and accept multiple forms of payment.",
+        "text": "What payment methods do you accept? We accept cash, all major credit cards (Visa, Mastercard, American Express, Discover), Apple Pay, and Google Pay. We can split checks and accept multiple forms of payment.",
+        "keywords": ["payment", "credit cards", "apple pay", "google pay", "cash", "split checks"]
+      }
+    },
+    {
+      "id": "faq_014",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "specials",
+        "question": "Do you have happy hour?",
+        "answer": "Yes, happy hour is Monday-Friday from 3pm-6pm with discounted appetizers and drinks.",
+        "text": "Do you have happy hour? Yes, happy hour is Monday-Friday from 3pm-6pm with discounted appetizers and drinks.",
+        "keywords": ["happy hour", "specials", "discounts", "deals", "promotions"]
+      }
+    },
+    {
+      "id": "faq_015",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "policies",
+        "question": "Is there a dress code?",
+        "answer": "No, we have a casual dress code. Come as you are and enjoy!",
+        "text": "Is there a dress code? No, we have a casual dress code. Come as you are and enjoy!",
+        "keywords": ["dress code", "attire", "casual", "what to wear"]
+      }
+    },
+    {
+      "id": "faq_016",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "amenities",
+        "question": "Do you have WiFi?",
+        "answer": "Yes, we offer free WiFi to our guests. Please ask your server for the password.",
+        "text": "Do you have WiFi? Yes, we offer free WiFi to our guests. Please ask your server for the password.",
+        "keywords": ["wifi", "internet", "wireless", "connectivity"]
+      }
+    },
+    {
+      "id": "faq_017",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "menu",
+        "question": "Can I make substitutions on menu items?",
+        "answer": "Yes, we're happy to accommodate reasonable substitutions and modifications. Please let your server know your preferences and any dietary restrictions.",
+        "text": "Can I make substitutions on menu items? Yes, we're happy to accommodate reasonable substitutions and modifications. Please let your server know your preferences and any dietary restrictions.",
+        "keywords": ["substitutions", "modifications", "customize", "changes", "dietary needs"]
+      }
+    },
+    {
+      "id": "faq_018",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "alcohol",
+        "question": "Do you serve alcohol?",
+        "answer": "Yes, we have a full bar with margaritas, beer, wine, and tequila. You must be 21+ to order alcoholic beverages.",
+        "text": "Do you serve alcohol? Yes, we have a full bar with margaritas, beer, wine, and tequila. You must be 21+ to order alcoholic beverages.",
+        "keywords": ["alcohol", "bar", "margaritas", "beer", "wine", "tequila", "drinks"]
+      }
+    },
+    {
+      "id": "faq_019",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "menu",
+        "question": "How spicy is your food?",
+        "answer": "Our menu items are marked with spice levels from 0-3. Most dishes are mild to medium, and we can adjust the spice level to your preference. Just ask your server!",
+        "text": "How spicy is your food? Our menu items are marked with spice levels from 0-3. Most dishes are mild to medium, and we can adjust the spice level to your preference. Just ask your server!",
+        "keywords": ["spicy", "spice level", "heat", "mild", "hot", "adjust spice"]
+      }
+    },
+    {
+      "id": "faq_020",
+      "values": [],
+      "metadata": {
+        "type": "faq",
+        "category": "entertainment",
+        "question": "Do you have live music?",
+        "answer": "Yes, we have live mariachi music on Friday and Saturday nights from 7pm-10pm.",
+        "text": "Do you have live music? Yes, we have live mariachi music on Friday and Saturday nights from 7pm-10pm.",
+        "keywords": ["live music", "mariachi", "entertainment", "friday", "saturday"]
+      }
+    },
+    {
+      "id": "menu_appetizer_001",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "appetizers",
+        "item_id": "app001",
+        "name": "Guacamole Tradicional",
+        "description": "Fresh avocados, cilantro, onions, tomatoes, lime, jalapeños, served with house-made tortilla chips",
+        "price": 12.99,
+        "spice_level": 2,
+        "dietary": "vegetarian, vegan, gluten-free, dairy-free",
+        "calories": 320,
+        "popular": true,
+        "text": "Guacamole Tradicional - Fresh avocados, cilantro, onions, tomatoes, lime, jalapeños, served with house-made tortilla chips. Price: $12.99. Vegetarian, vegan, gluten-free, dairy-free. 320 calories.",
+        "keywords": ["guacamole", "appetizer", "avocado", "chips", "vegan", "gluten-free"]
+      }
+    },
+    {
+      "id": "menu_appetizer_002",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "appetizers",
+        "item_id": "app002",
+        "name": "Queso Fundido",
+        "description": "Melted Chihuahua cheese with chorizo, roasted poblano peppers, served with flour tortillas",
+        "price": 14.99,
+        "spice_level": 2,
+        "dietary": "contains dairy, gluten, pork",
+        "calories": 580,
+        "popular": true,
+        "text": "Queso Fundido - Melted Chihuahua cheese with chorizo, roasted poblano peppers, served with flour tortillas. Price: $14.99. 580 calories. Popular item.",
+        "keywords": ["queso fundido", "cheese dip", "chorizo", "appetizer"]
+      }
+    },
+    {
+      "id": "menu_appetizer_003",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "appetizers",
+        "item_id": "app003",
+        "name": "Nachos Supreme",
+        "description": "House-made tortilla chips topped with refried beans, melted cheese, jalapeños, sour cream, guacamole, pico de gallo",
+        "price": 13.99,
+        "spice_level": 2,
+        "dietary": "vegetarian",
+        "calories": 890,
+        "serves": 2,
+        "text": "Nachos Supreme - House-made tortilla chips topped with refried beans, melted cheese, jalapeños, sour cream, guacamole, pico de gallo. Price: $13.99. Serves 2. Add protein options available.",
+        "keywords": ["nachos", "appetizer", "shareable", "cheese", "beans"]
+      }
+    },
+    {
+      "id": "menu_appetizer_004",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "appetizers",
+        "item_id": "app004",
+        "name": "Elote (Mexican Street Corn)",
+        "description": "Grilled corn on the cob with mayo, cotija cheese, chili powder, lime",
+        "price": 7.99,
+        "spice_level": 1,
+        "dietary": "vegetarian, gluten-free",
+        "calories": 250,
+        "text": "Elote (Mexican Street Corn) - Grilled corn on the cob with mayo, cotija cheese, chili powder, lime. Price: $7.99. Vegetarian, gluten-free. 250 calories.",
+        "keywords": ["elote", "corn", "street corn", "vegetarian", "appetizer"]
+      }
+    },
+    {
+      "id": "menu_taco_001",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "tacos",
+        "item_id": "taco001",
+        "name": "Tacos al Pastor",
+        "description": "Marinated pork with pineapple, onions, cilantro, served on corn tortillas",
+        "price": 15.99,
+        "quantity": 3,
+        "spice_level": 2,
+        "dietary": "gluten-free, dairy-free",
+        "calories": 420,
+        "popular": true,
+        "signature_dish": true,
+        "text": "Tacos al Pastor - Marinated pork with pineapple, onions, cilantro, served on corn tortillas. Price: $15.99 for 3 tacos. Signature dish. Gluten-free, dairy-free. 420 calories.",
+        "keywords": ["tacos", "al pastor", "pork", "pineapple", "signature", "popular"]
+      }
+    },
+    {
+      "id": "menu_taco_002",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "tacos",
+        "item_id": "taco002",
+        "name": "Tacos de Carne Asada",
+        "description": "Grilled steak with onions, cilantro, guacamole, served on corn tortillas",
+        "price": 16.99,
+        "quantity": 3,
+        "spice_level": 1,
+        "dietary": "gluten-free, dairy-free",
+        "calories": 480,
+        "popular": true,
+        "text": "Tacos de Carne Asada - Grilled steak with onions, cilantro, guacamole, served on corn tortillas. Price: $16.99 for 3 tacos. Popular. Gluten-free, dairy-free. 480 calories.",
+        "keywords": ["tacos", "carne asada", "steak", "beef", "grilled", "popular"]
+      }
+    },
+    {
+      "id": "menu_taco_003",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "tacos",
+        "item_id": "taco003",
+        "name": "Fish Tacos",
+        "description": "Beer-battered or grilled fish, cabbage slaw, chipotle crema, pico de gallo",
+        "price": 16.99,
+        "quantity": 3,
+        "spice_level": 2,
+        "dietary": "contains fish, dairy, gluten (grilled option is gluten-free)",
+        "calories": 450,
+        "text": "Fish Tacos - Beer-battered or grilled fish, cabbage slaw, chipotle crema, pico de gallo. Price: $16.99 for 3 tacos. Can be made gluten-free with grilled option. 450 calories.",
+        "keywords": ["tacos", "fish tacos", "seafood", "battered", "grilled"]
+      }
+    },
+    {
+      "id": "menu_taco_004",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "tacos",
+        "item_id": "taco004",
+        "name": "Vegetarian Tacos",
+        "description": "Grilled vegetables, black beans, avocado, lettuce, pico de gallo",
+        "price": 13.99,
+        "quantity": 3,
+        "spice_level": 1,
+        "dietary": "vegetarian, vegan, gluten-free, dairy-free",
+        "calories": 320,
+        "text": "Vegetarian Tacos - Grilled vegetables, black beans, avocado, lettuce, pico de gallo. Price: $13.99 for 3 tacos. Vegetarian, vegan, gluten-free, dairy-free. 320 calories.",
+        "keywords": ["tacos", "vegetarian", "vegan", "vegetables", "plant-based", "healthy"]
+      }
+    },
+    {
+      "id": "menu_entree_001",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "entrees",
+        "item_id": "ent001",
+        "name": "Enchiladas Verdes",
+        "description": "Three corn tortillas filled with chicken, topped with tomatillo sauce, sour cream, cotija cheese, served with rice and beans",
+        "price": 17.99,
+        "quantity": 3,
+        "spice_level": 2,
+        "dietary": "gluten-free, contains chicken and dairy",
+        "calories": 720,
+        "text": "Enchiladas Verdes - Three corn tortillas filled with chicken, topped with tomatillo sauce, sour cream, cotija cheese, served with rice and beans. Price: $17.99. Gluten-free. 720 calories.",
+        "keywords": ["enchiladas", "verdes", "chicken", "tomatillo", "entree", "rice and beans"]
+      }
+    },
+    {
+      "id": "menu_entree_002",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "entrees",
+        "item_id": "ent002",
+        "name": "Carnitas Platter",
+        "description": "Slow-cooked pork shoulder, served with rice, beans, guacamole, pico de gallo, tortillas",
+        "price": 19.99,
+        "spice_level": 1,
+        "dietary": "contains pork, dairy-free",
+        "calories": 890,
+        "popular": true,
+        "text": "Carnitas Platter - Slow-cooked pork shoulder, served with rice, beans, guacamole, pico de gallo, tortillas. Price: $19.99. Popular item. Dairy-free. 890 calories.",
+        "keywords": ["carnitas", "pork", "platter", "entree", "popular", "mexican"]
+      }
+    },
+    {
+      "id": "menu_entree_003",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "entrees",
+        "item_id": "ent003",
+        "name": "Mole Poblano",
+        "description": "Chicken breast in traditional mole sauce with chocolate, chilies, spices, served with rice and beans",
+        "price": 18.99,
+        "spice_level": 2,
+        "dietary": "gluten-free, dairy-free, contains nuts",
+        "calories": 780,
+        "signature_dish": true,
+        "text": "Mole Poblano - Chicken breast in traditional mole sauce with chocolate, chilies, spices, served with rice and beans. Price: $18.99. Signature dish. Gluten-free, dairy-free. 780 calories.",
+        "keywords": ["mole", "poblano", "chicken", "chocolate", "signature", "traditional"]
+      }
+    },
+    {
+      "id": "menu_entree_004",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "entrees",
+        "item_id": "ent004",
+        "name": "Fajitas",
+        "description": "Sizzling skillet with bell peppers, onions, served with rice, beans, guacamole, sour cream, cheese, tortillas",
+        "price_chicken": 18.99,
+        "price_steak": 21.99,
+        "price_shrimp": 22.99,
+        "price_vegetarian": 16.99,
+        "spice_level": 2,
+        "dietary": "contains dairy and gluten",
+        "calories": 920,
+        "popular": true,
+        "text": "Fajitas - Sizzling skillet with bell peppers, onions, served with rice, beans, guacamole, sour cream, cheese, tortillas. Multiple protein options available: Chicken $18.99, Steak $21.99, Shrimp $22.99, Vegetarian $16.99. Popular item. 920 calories.",
+        "keywords": ["fajitas", "sizzling", "chicken", "steak", "shrimp", "popular", "entree"]
+      }
+    },
+    {
+      "id": "menu_entree_005",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "entrees",
+        "item_id": "ent005",
+        "name": "Chile Relleno",
+        "description": "Roasted poblano pepper stuffed with cheese, coated in egg batter, topped with ranchero sauce, served with rice and beans",
+        "price": 16.99,
+        "spice_level": 2,
+        "dietary": "vegetarian, contains dairy, eggs, gluten",
+        "calories": 650,
+        "text": "Chile Relleno - Roasted poblano pepper stuffed with cheese, coated in egg batter, topped with ranchero sauce, served with rice and beans. Price: $16.99. Vegetarian. 650 calories.",
+        "keywords": ["chile relleno", "poblano", "cheese", "vegetarian", "entree"]
+      }
+    },
+    {
+      "id": "menu_dessert_001",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "desserts",
+        "item_id": "des001",
+        "name": "Churros",
+        "description": "Fried dough pastry with cinnamon sugar, served with chocolate dipping sauce",
+        "price": 7.99,
+        "quantity": 4,
+        "calories": 380,
+        "popular": true,
+        "text": "Churros - Fried dough pastry with cinnamon sugar, served with chocolate dipping sauce. Price: $7.99 for 4 pieces. Popular dessert. 380 calories.",
+        "keywords": ["churros", "dessert", "fried", "cinnamon", "chocolate", "popular"]
+      }
+    },
+    {
+      "id": "menu_dessert_002",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "desserts",
+        "item_id": "des002",
+        "name": "Flan",
+        "description": "Traditional Mexican custard with caramel sauce",
+        "price": 6.99,
+        "calories": 320,
+        "text": "Flan - Traditional Mexican custard with caramel sauce. Price: $6.99. 320 calories.",
+        "keywords": ["flan", "dessert", "custard", "caramel", "traditional"]
+      }
+    },
+    {
+      "id": "menu_dessert_003",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "desserts",
+        "item_id": "des003",
+        "name": "Tres Leches Cake",
+        "description": "Sponge cake soaked in three types of milk, topped with whipped cream",
+        "price": 7.99,
+        "calories": 420,
+        "popular": true,
+        "text": "Tres Leches Cake - Sponge cake soaked in three types of milk, topped with whipped cream. Price: $7.99. Popular dessert. 420 calories.",
+        "keywords": ["tres leches", "cake", "dessert", "milk cake", "popular"]
+      }
+    },
+    {
+      "id": "menu_dessert_004",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "desserts",
+        "item_id": "des004",
+        "name": "Fried Ice Cream",
+        "description": "Vanilla ice cream with crispy coating, honey, whipped cream, cherry",
+        "price": 7.99,
+        "calories": 450,
+        "text": "Fried Ice Cream - Vanilla ice cream with crispy coating, honey, whipped cream, cherry. Price: $7.99. 450 calories.",
+        "keywords": ["fried ice cream", "dessert", "ice cream", "crispy"]
+      }
+    },
+    {
+      "id": "info_contact",
+      "values": [],
+      "metadata": {
+        "type": "restaurant_info",
+        "category": "contact",
+        "text": "Casa Guadalajara contact information: Phone +1-555-0123, Email info@casaguadalajara.com, Website https://www.casaguadalajara.com. Located at 1234 Mission Street, San Diego, CA 92101.",
+        "phone": "+1-555-0123",
+        "email": "info@casaguadalajara.com",
+        "website": "https://www.casaguadalajara.com",
+        "address": "1234 Mission Street, San Diego, CA 92101",
+        "keywords": ["contact", "phone", "email", "address", "location"]
+      }
+    },
+    {
+      "id": "info_hours_weekday",
+      "values": [],
+      "metadata": {
+        "type": "restaurant_info",
+        "category": "hours",
+        "text": "Casa Guadalajara weekday hours: Monday-Thursday 11:00 AM to 10:00 PM, Friday 11:00 AM to 11:00 PM. Kitchen closes 30 minutes before closing time.",
+        "keywords": ["hours", "weekday", "monday", "tuesday", "wednesday", "thursday", "friday", "schedule"]
+      }
+    },
+    {
+      "id": "info_hours_weekend",
+      "values": [],
+      "metadata": {
+        "type": "restaurant_info",
+        "category": "hours",
+        "text": "Casa Guadalajara weekend hours: Saturday 10:00 AM to 11:00 PM, Sunday 10:00 AM to 9:00 PM. Weekend brunch served 10:00 AM to 2:00 PM.",
+        "keywords": ["hours", "weekend", "saturday", "sunday", "brunch", "schedule"]
+      }
+    },
+    {
+      "id": "info_special_hours",
+      "values": [],
+      "metadata": {
+        "type": "restaurant_info",
+        "category": "hours",
+        "text": "Casa Guadalajara special hours: Happy hour Monday-Friday 3:00 PM to 6:00 PM with discounted appetizers and drinks. Weekend brunch Saturday-Sunday 10:00 AM to 2:00 PM with bottomless mimosas.",
+        "keywords": ["happy hour", "brunch", "special hours", "discounts", "mimosas"]
+      }
+    },
+    {
+      "id": "info_holiday_hours",
+      "values": [],
+      "metadata": {
+        "type": "restaurant_info",
+        "category": "hours",
+        "text": "Casa Guadalajara holiday hours: Closed on Thanksgiving and Christmas Day. Special extended hours on Cinco de Mayo (10 AM to 1 AM). Modified hours on New Year's Day, Christmas Eve, and Independence Day.",
+        "keywords": ["holiday hours", "thanksgiving", "christmas", "cinco de mayo", "closed"]
+      }
+    },
+    {
+      "id": "service_dine_in",
+      "values": [],
+      "metadata": {
+        "type": "service_info",
+        "category": "dine_in",
+        "text": "Casa Guadalajara offers dine-in service with 120 seat capacity. Reservations accepted for parties of 1-20 guests, up to 30 days in advance. Book by phone, website, or walk-in. Indoor seating, outdoor patio, bar seating, booths, and high chairs available.",
+        "capacity": 120,
+        "reservations": true,
+        "keywords": ["dine-in", "seating", "reservations", "patio", "indoor", "outdoor"]
+      }
+    },
+    {
+      "id": "service_takeout",
+      "values": [],
+      "metadata": {
+        "type": "service_info",
+        "category": "takeout",
+        "text": "Casa Guadalajara offers takeout service. Order by phone, website, or in-person. Typical ready time is 20 minutes. Curbside pickup available. No packaging fee.",
+        "ready_time": 20,
+        "curbside": true,
+        "keywords": ["takeout", "to-go", "pickup", "curbside", "order"]
+      }
+    },
+    {
+      "id": "service_delivery",
+      "values": [],
+      "metadata": {
+        "type": "service_info",
+        "category": "delivery",
+        "text": "Casa Guadalajara offers delivery through Uber Eats, DoorDash, and Grubhub. 5-mile delivery radius. $15 minimum order. Estimated delivery time 45 minutes.",
+        "platforms": ["Uber Eats", "DoorDash", "Grubhub"],
+        "minimum_order": 15.00,
+        "delivery_time": 45,
+        "keywords": ["delivery", "uber eats", "doordash", "grubhub", "food delivery"]
+      }
+    },
+    {
+      "id": "service_catering",
+      "values": [],
+      "metadata": {
+        "type": "service_info",
+        "category": "catering",
+        "text": "Casa Guadalajara offers catering for 10-200 guests. $100 minimum order. 48 hours advance notice required. Packages include Taco Bar ($18.99/person), Fajita Fiesta ($22.99/person), and Enchilada Platter ($19.99/person). Contact catering@casaguadalajara.com or +1-555-0123.",
+        "minimum_order": 100,
+        "advance_notice_hours": 48,
+        "party_size_min": 10,
+        "party_size_max": 200,
+        "keywords": ["catering", "events", "party", "taco bar", "fajitas", "large orders"]
+      }
+    },
+    {
+      "id": "service_private_events",
+      "values": [],
+      "metadata": {
+        "type": "service_info",
+        "category": "private_events",
+        "text": "Casa Guadalajara hosts private events. Private room holds 40 guests. Full restaurant buyout available for up to 120 guests. Perfect for birthdays, corporate events, rehearsal dinners, graduations, and anniversaries. Amenities include sound system, projector, custom menus, and decorations allowed. Book 60 days in advance. Contact events@casaguadalajara.com.",
+        "private_room_capacity": 40,
+        "full_buyout_capacity": 120,
+        "advance_booking_days": 60,
+        "keywords": ["private events", "parties", "birthday", "corporate", "private room", "buyout"]
+      }
+    },
+    {
+      "id": "policy_payment",
+      "values": [],
+      "metadata": {
+        "type": "policy",
+        "category": "payment",
+        "text": "Casa Guadalajara accepts cash, Visa, Mastercard, American Express, Discover, Apple Pay, and Google Pay. Split checks available. 18% auto-gratuity applies to parties of 6 or more.",
+        "split_checks": true,
+        "auto_gratuity_party_size": 6,
+        "auto_gratuity_percentage": 18,
+        "keywords": ["payment", "credit cards", "apple pay", "split check", "gratuity", "tip"]
+      }
+    },
+    {
+      "id": "policy_accessibility",
+      "values": [],
+      "metadata": {
+        "type": "policy",
+        "category": "accessibility",
+        "text": "Casa Guadalajara is fully wheelchair accessible with accessible parking, entrances, restrooms, and seating. Braille menus available. High chairs and changing tables provided.",
+        "wheelchair_accessible": true,
+        "braille_menu": true,
+        "high_chairs": true,
+        "keywords": ["accessibility", "wheelchair", "ADA", "disabled access", "braille"]
+      }
+    },
+    {
+      "id": "policy_pets",
+      "values": [],
+      "metadata": {
+        "type": "policy",
+        "category": "pets",
+        "text": "Casa Guadalajara welcomes well-behaved dogs on the outdoor patio. Service animals welcome throughout the restaurant. Pets not allowed in indoor dining areas.",
+        "outdoor_patio": true,
+        "service_animals": true,
+        "keywords": ["pets", "dogs", "pet-friendly", "patio", "service animals"]
+      }
+    },
+    {
+      "id": "policy_celebrations",
+      "values": [],
+      "metadata": {
+        "type": "policy",
+        "category": "celebrations",
+        "text": "Casa Guadalajara welcomes birthday celebrations. Complimentary dessert for birthday person. Outside cakes allowed with no cutting fee. Staff will sing and help celebrate.",
+        "birthday_dessert": true,
+        "outside_cake": true,
+        "cake_fee": 0,
+        "keywords": ["birthday", "celebration", "cake", "complimentary dessert", "party"]
+      }
+    },
+    {
+      "id": "policy_dietary",
+      "values": [],
+      "metadata": {
+        "type": "policy",
+        "category": "dietary",
+        "text": "Casa Guadalajara accommodates dietary restrictions including vegetarian, vegan, gluten-free, and allergy-friendly options. Substitutions and modifications available. Inform server of any allergies or dietary needs.",
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": true,
+        "allergy_friendly": true,
+        "keywords": ["dietary", "allergies", "vegetarian", "vegan", "gluten-free", "restrictions"]
+      }
+    },
+    {
+      "id": "loyalty_program",
+      "values": [],
+      "metadata": {
+        "type": "program",
+        "category": "loyalty",
+        "text": "Casa Rewards loyalty program is free to join. Earn 1 point per dollar spent. Redeem 100 points for $10 off. Birthday reward of $15 off. Free appetizer as sign-up bonus. Enroll in-person, website, or mobile app.",
+        "program_name": "Casa Rewards",
+        "points_per_dollar": 1,
+        "redemption": "100 points = $10 off",
+        "birthday_reward": "$15 off",
+        "signup_bonus": "Free appetizer",
+        "keywords": ["loyalty", "rewards", "points", "birthday reward", "free appetizer"]
+      }
+    },
+    {
+      "id": "amenity_wifi",
+      "values": [],
+      "metadata": {
+        "type": "amenity",
+        "category": "wifi",
+        "text": "Casa Guadalajara offers free WiFi to guests. Password required - ask your server for access.",
+        "keywords": ["wifi", "internet", "wireless", "connectivity"]
+      }
+    },
+    {
+      "id": "amenity_parking",
+      "values": [],
+      "metadata": {
+        "type": "amenity",
+        "category": "parking",
+        "text": "Parking available at Casa Guadalajara: street parking (free after 6pm) and adjacent paid parking lot.",
+        "street_parking": true,
+        "parking_lot": true,
+        "free_after": "6pm",
+        "keywords": ["parking", "lot", "street parking", "free parking"]
+      }
+    },
+    {
+      "id": "amenity_outdoor_seating",
+      "values": [],
+      "metadata": {
+        "type": "amenity",
+        "category": "outdoor_seating",
+        "text": "Casa Guadalajara has outdoor patio seating for 30 guests. Heated, covered, and pet-friendly.",
+        "capacity": 30,
+        "heated": true,
+        "covered": true,
+        "pet_friendly": true,
+        "keywords": ["outdoor", "patio", "heated", "covered", "seating"]
+      }
+    },
+    {
+      "id": "amenity_bar",
+      "values": [],
+      "metadata": {
+        "type": "amenity",
+        "category": "bar",
+        "text": "Casa Guadalajara has a full bar with margaritas, beer, wine, and tequila. Happy hour Monday-Friday 3pm-6pm. Bar seating available.",
+        "full_bar": true,
+        "happy_hour": true,
+        "keywords": ["bar", "drinks", "alcohol", "happy hour", "margaritas"]
+      }
+    },
+    {
+      "id": "amenity_live_music",
+      "values": [],
+      "metadata": {
+        "type": "amenity",
+        "category": "entertainment",
+        "text": "Casa Guadalajara features live mariachi music on Friday and Saturday nights from 7pm-10pm. Traditional Mexican background music throughout the week.",
+        "live_music": true,
+        "schedule": "Friday-Saturday 7pm-10pm",
+        "music_type": "mariachi",
+        "keywords": ["live music", "mariachi", "entertainment", "friday", "saturday"]
+      }
+    },
+    {
+      "id": "special_taco_tuesday",
+      "values": [],
+      "metadata": {
+        "type": "special_event",
+        "category": "weekly_special",
+        "text": "Taco Tuesday at Casa Guadalajara: $2.50 tacos all day every Tuesday.",
+        "day": "tuesday",
+        "recurring": true,
+        "keywords": ["taco tuesday", "special", "deal", "discount", "tacos"]
+      }
+    },
+    {
+      "id": "special_margarita_monday",
+      "values": [],
+      "metadata": {
+        "type": "special_event",
+        "category": "weekly_special",
+        "text": "Margarita Monday at Casa Guadalajara: $5 house margaritas all day every Monday.",
+        "day": "monday",
+        "recurring": true,
+        "keywords": ["margarita monday", "special", "deal", "discount", "margaritas"]
+      }
+    },
+    {
+      "id": "special_cinco_de_mayo",
+      "values": [],
+      "metadata": {
+        "type": "special_event",
+        "category": "annual_event",
+        "text": "Casa Guadalajara Cinco de Mayo celebration on May 5th: Extended hours (10am-1am), live music, and special menu items. All-day celebration.",
+        "date": "05-05",
+        "annual": true,
+        "keywords": ["cinco de mayo", "may 5", "celebration", "special event", "extended hours"]
+      }
+    },
+    {
+      "id": "special_dia_de_los_muertos",
+      "values": [],
+      "metadata": {
+        "type": "special_event",
+        "category": "annual_event",
+        "text": "Casa Guadalajara Day of the Dead (Dia de los Muertos) celebration on November 1st: Traditional altar, decorations, and special dishes honoring Mexican heritage.",
+        "date": "11-01",
+        "annual": true,
+        "keywords": ["dia de los muertos", "day of the dead", "november 1", "celebration", "altar"]
+      }
+    },
+    {
+      "id": "about_restaurant",
+      "values": [],
+      "metadata": {
+        "type": "about",
+        "category": "story",
+        "text": "Casa Guadalajara was founded in 1998 by Maria and Carlos Hernandez from Guadalajara, Mexico. Family-owned restaurant serving authentic Mexican cuisine with recipes passed down through generations for over 25 years. Mission: Provide authentic Mexican cuisine in a warm, welcoming atmosphere where every guest feels like family.",
+        "established": 1998,
+        "owners": "Maria & Carlos Hernandez",
+        "keywords": ["about", "history", "family-owned", "authentic", "guadalajara", "founders"]
+      }
+    },
+    {
+      "id": "about_staff",
+      "values": [],
+      "metadata": {
+        "type": "about",
+        "category": "staff",
+        "text": "Casa Guadalajara management: Owners Maria & Carlos Hernandez, Head Chef Antonio Ramirez, General Manager Sofia Martinez. Staff of 45 employees. Currently hiring servers, line cooks, and dishwashers.",
+        "owner": "Maria & Carlos Hernandez",
+        "head_chef": "Chef Antonio Ramirez",
+        "general_manager": "Sofia Martinez",
+        "staff_size": 45,
+        "keywords": ["staff", "management", "owners", "chef", "hiring", "jobs"]
+      }
+    },
+    {
+      "id": "health_safety",
+      "values": [],
+      "metadata": {
+        "type": "compliance",
+        "category": "health",
+        "text": "Casa Guadalajara maintains an 'A' health score. Last inspection October 15, 2024. Food handler certified, food safety certified. Allergen information available. High-touch surfaces cleaned hourly, kitchen deep-cleaned daily.",
+        "health_score": "A",
+        "last_inspection": "2024-10-15",
+        "certified": true,
+        "keywords": ["health score", "inspection", "safety", "cleanliness", "certified"]
+      }
+    },
+    {
+      "id": "sustainability",
+      "values": [],
+      "metadata": {
+        "type": "initiative",
+        "category": "sustainability",
+        "text": "Casa Guadalajara sustainability practices: Locally sourced ingredients, compostable takeout containers, recycling program, energy-efficient kitchen equipment, minimal food waste program, organic options available.",
+        "local_sourcing": true,
+        "compostable_containers": true,
+        "recycling": true,
+        "keywords": ["sustainability", "eco-friendly", "local", "organic", "recycling", "green"]
+      }
+    },
+    {
+      "id": "reviews_ratings",
+      "values": [],
+      "metadata": {
+        "type": "social_proof",
+        "category": "reviews",
+        "text": "Casa Guadalajara ratings: Google 4.7/5 (1,243 reviews), Yelp 4.5/5 (892 reviews), TripAdvisor 4.5/5 (567 reviews). Awards: Best Mexican Restaurant 2023 (San Diego Restaurant Association), Top 10 Tacos 2024 (San Diego Magazine), TripAdvisor Certificate of Excellence 2022.",
+        "google_rating": 4.7,
+        "yelp_rating": 4.5,
+        "tripadvisor_rating": 4.5,
+        "keywords": ["reviews", "ratings", "awards", "best restaurant", "highly rated"]
+      }
+    },
+    {
+      "id": "gift_cards",
+      "values": [],
+      "metadata": {
+        "type": "product",
+        "category": "gift_cards",
+        "text": "Casa Guadalajara gift cards available for purchase in-restaurant or online. Denominations: $25, $50, $100, or custom amounts. No expiration date. Check balance in-restaurant, by phone, or online.",
+        "available": true,
+        "no_expiration": true,
+        "denominations": [25, 50, 100],
+        "keywords": ["gift cards", "gift certificate", "present", "purchase"]
+      }
+    },
+    {
+      "id": "catering_taco_bar",
+      "values": [],
+      "metadata": {
+        "type": "catering_package",
+        "category": "catering",
+        "package_name": "Taco Bar",
+        "price_per_person": 18.99,
+        "minimum_guests": 10,
+        "text": "Casa Guadalajara Taco Bar catering package: $18.99 per person, minimum 10 guests. Includes choice of 3 proteins (chicken, carnitas, carne asada, al pastor, or vegetarian), tortillas, rice, beans, guacamole, sour cream, cheese, salsa, and chips.",
+        "keywords": ["catering", "taco bar", "party", "event catering", "tacos"]
+      }
+    },
+    {
+      "id": "catering_fajita_fiesta",
+      "values": [],
+      "metadata": {
+        "type": "catering_package",
+        "category": "catering",
+        "package_name": "Fajita Fiesta",
+        "price_per_person": 22.99,
+        "minimum_guests": 10,
+        "text": "Casa Guadalajara Fajita Fiesta catering package: $22.99 per person, minimum 10 guests. Includes choice of 2 proteins (chicken, steak, or shrimp), grilled peppers and onions, tortillas, rice, beans, guacamole, sour cream, cheese, and pico de gallo.",
+        "keywords": ["catering", "fajitas", "party", "event catering", "sizzling"]
+      }
+    },
+    {
+      "id": "catering_enchilada_platter",
+      "values": [],
+      "metadata": {
+        "type": "catering_package",
+        "category": "catering",
+        "package_name": "Enchilada Platter",
+        "price_per_person": 19.99,
+        "minimum_guests": 10,
+        "text": "Casa Guadalajara Enchilada Platter catering package: $19.99 per person, minimum 10 guests. Includes assorted enchiladas (chicken verde, beef red sauce, cheese), rice, beans, and salad.",
+        "keywords": ["catering", "enchiladas", "party", "event catering"]
+      }
+    },
+    {
+      "id": "beverage_margaritas",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "alcohol",
+        "text": "Casa Guadalajara margaritas: House Margarita (regular $8.99, large $12.99, pitcher $32.99), Premium Margarita (regular $11.99, large $15.99). Flavors: lime, strawberry, mango, peach, jalapeño. Available frozen or on the rocks. Must be 21+ to order.",
+        "keywords": ["margaritas", "drinks", "alcohol", "cocktails", "frozen", "flavors"]
+      }
+    },
+    {
+      "id": "beverage_beer",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "alcohol",
+        "text": "Casa Guadalajara beer selection: Mexican beers include Corona, Modelo Especial, Pacifico, Dos Equis ($5.99), Tecate ($4.99). Domestic drafts available ($4.50). Michelada beer cocktail ($7.99). Must be 21+ to order.",
+        "keywords": ["beer", "cerveza", "mexican beer", "corona", "modelo", "drinks"]
+      }
+    },
+    {
+      "id": "beverage_non_alcoholic",
+      "values": [],
+      "metadata": {
+        "type": "menu_item",
+        "category": "beverages",
+        "text": "Casa Guadalajara non-alcoholic beverages: Horchata, Jamaica (hibiscus tea), Tamarindo ($3.99), Mexican Coke ($3.50), Soft drinks with free refills ($2.99), Coffee with free refills ($2.50), Iced tea with free refills ($2.99).",
+        "keywords": ["drinks", "beverages", "horchata", "jamaica", "soft drinks", "non-alcoholic"]
+      }
+    },
+    {
+      "id": "kids_menu_overview",
+      "values": [],
+      "metadata": {
+        "type": "menu_category",
+        "category": "kids",
+        "text": "Casa Guadalajara kids menu for children 12 and under: Cheese Quesadilla, Kids Taco, Chicken Tenders, Nachos. All items $6.99-$7.99 and include drink choice (milk, juice, or soft drink). Served with rice and beans or fries.",
+        "age_limit": 12,
+        "includes_drink": true,
+        "keywords": ["kids menu", "children", "kids meals", "family friendly"]
+      }
+    },
+    {
+      "id": "sides_overview",
+      "values": [],
+      "metadata": {
+        "type": "menu_category",
+        "category": "sides",
+        "text": "Casa Guadalajara sides and extras: Mexican Rice ($3.99), Refried Beans ($3.99), Black Beans ($3.99), Chips & Salsa ($5.99), Sour Cream ($1.99), Extra Guacamole ($3.99), Tortillas - corn or flour ($2.99).",
+        "keywords": ["sides", "extras", "rice", "beans", "chips", "guacamole", "add-ons"]
+      }
+    },
+    {
+      "id": "combo_plates",
+      "values": [],
+      "metadata": {
+        "type": "menu_category",
+        "category": "combinations",
+        "text": "Casa Guadalajara combination plates: Small Combo - Pick 2 items ($15.99), Grande Combo - Pick 3 items ($18.99). Choose from: taco, enchilada, tamale, chile relleno, or tostada. All combos served with rice and beans.",
+        "keywords": ["combo", "combination", "mix and match", "variety", "value"]
+      }
+    },
+    {
+      "id": "location_address",
+      "values": [],
+      "metadata": {
+        "type": "location",
+        "category": "address",
+        "text": "Casa Guadalajara location: 1234 Mission Street, San Diego, CA 92101. Coordinates: 32.7157, -117.1611. Wheelchair accessible with accessible parking, entrances, restrooms, and seating.",
+        "street": "1234 Mission Street",
+        "city": "San Diego",
+        "state": "CA",
+        "zip": "92101",
+        "latitude": 32.7157,
+        "longitude": -117.1611,
+        "keywords": ["location", "address", "directions", "where", "san diego"]
+      }
+    }
+  ],
+  "notes": {
+    "vector_generation": "The 'values' arrays are empty placeholders. In production, these would be populated with embedding vectors generated from the 'text' field in metadata using an embedding model like OpenAI's text-embedding-ada-002, Cohere embed, or similar.",
+    "typical_vector_dimension": "Common dimensions are 1536 (OpenAI), 768 (sentence-transformers), or 384 (all-MiniLM-L6-v2)",
+    "indexing_strategy": "Each vector represents a searchable unit optimized for semantic similarity. FAQ questions, menu items, policies, and restaurant information are separated for better retrieval accuracy.",
+    "metadata_usage": "Rich metadata enables filtering (e.g., filter by category='dietary' for dietary questions) and provides context for responses without requiring full text regeneration.",
+    "recommended_setup": {
+      "index_name": "restaurant-knowledge-base",
+      "dimension": 1536,
+      "metric": "cosine",
+      "pod_type": "p1.x1 or s1"
+    }
+  }
+}
